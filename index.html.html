@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מחשבון זכאות למלגת מיל-go תשפ"ז | אפיקדמיה</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <style>
+        body {
+            font-family: 'Assistant', sans-serif;
+            transition: font-size 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Rubik', sans-serif;
+        }
+        /* מצבי נגישות */
+        body.a11y-contrast {
+            background-color: #000000 !important;
+            color: #ffffff !important;
+        }
+        body.a11y-contrast .bg-white,
+        body.a11y-contrast .bg-slate-50,
+        body.a11y-contrast .bg-indigo-50,
+        body.a11y-contrast .bg-emerald-50,
+        body.a11y-contrast .bg-amber-50,
+        body.a11y-contrast .bg-red-50 {
+            background-color: #111111 !important;
+            color: #ffffff !important;
+            border-color: #facc15 !important;
+        }
+        body.a11y-contrast .text-slate-500,
+        body.a11y-contrast .text-slate-600,
+        body.a11y-contrast .text-slate-700,
+        body.a11y-contrast .text-slate-800,
+        body.a11y-contrast .text-slate-900 {
+            color: #f8fafc !important;
+        }
+        body.a11y-contrast input,
+        body.a11y-contrast select {
+            background-color: #000000 !important;
+            color: #facc15 !important;
+            border-color: #facc15 !important;
+        }
+        body.a11y-links a,
+        body.a11y-links button {
+            outline: 2px solid #f59e0b !important;
+            outline-offset: 2px;
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { background: #ffffff !important; color: #000000 !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased min-h-screen flex flex-col">
+
+    <!-- סרגל נגישות עליון -->
+    <div class="bg-slate-900 text-slate-200 text-xs py-2 px-4 border-b border-slate-800 no-print">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span>אפיקדמיה • מחשבון רשמי מעודכן לתקנון מיל-go תשפ"ז ונתוני למ"ס 2021</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5" role="toolbar" aria-label="כלי נגישות">
+                <button type="button" onclick="adjustFontSize(1)" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition">א+</button>
+                <button type="button" onclick="adjustFontSize(-1)" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition">א-</button>
+                <button type="button" onclick="toggleContrast()" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition">ניגודיות גבוהה</button>
+                <button type="button" onclick="toggleLinks()" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition">הדגשת קישורים</button>
+                <button type="button" onclick="resetAllCalculator()" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition">איפוס</button>
+                <button type="button" onclick="openA11yModal()" class="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold transition">הצהרת נגישות</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- כותרת עליונה (Header) -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm no-print">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-700 to-emerald-600 text-white flex items-center justify-center font-display font-extrabold text-xl shadow-md">
+                    א׳
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-xl font-extrabold text-slate-900 leading-tight">
+                        מחשבון זכאות למלגת מיל-go תשפ"ז | אפיקדמיה
+                    </h1>
+                    <p class="text-xs sm:text-sm text-slate-500">
+                        סימולטור ניקוד מלא, בדיקת תנאי סף וצ'ק-ליסט מסמכים מותאם אישית
+                    </p>
+                </div>
+            </div>
+
+            <a href="https://chat.whatsapp.com/KAwPu9KNrnPF19razJZmIz" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition">
+                <i class="fa-brands fa-whatsapp text-base"></i>
+                <span>לקבוצת המלגות של אפיקדמיה</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- תוכן מרכזי -->
+    <main class="max-w-6xl mx-auto w-full px-4 py-8 flex-1">
+        <!-- סרגל ניווט בין 4 השלבים -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-8 no-print">
+            <button type="button" onclick="goToStep(1)" id="nav-step-1"
+                    class="step-nav-btn p-3 rounded-2xl border-2 border-indigo-600 bg-indigo-50 text-indigo-900 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                <span class="w-6 h-6 rounded-full bg-indigo-600 text-white text-xs flex items-center justify-center font-extrabold">1</span>
+                <span>תנאי סף</span>
+            </button>
+            <button type="button" onclick="goToStep(2)" id="nav-step-2"
+                    class="step-nav-btn p-3 rounded-2xl border border-slate-200 bg-white text-slate-600 hover:border-indigo-300 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 text-xs flex items-center justify-center font-extrabold">2</span>
+                <span>יישוב ואשכול</span>
+            </button>
+            <button type="button" onclick="goToStep(3)" id="nav-step-3"
+                    class="step-nav-btn p-3 rounded-2xl border border-slate-200 bg-white text-slate-600 hover:border-indigo-300 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 text-xs flex items-center justify-center font-extrabold">3</span>
+                <span>הכנסות ומשפחה</span>
+            </button>
+            <button type="button" onclick="goToStep(4)" id="nav-step-4"
+                    class="step-nav-btn p-3 rounded-2xl border border-slate-200 bg-white text-slate-600 hover:border-indigo-300 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                <span class="w-6 h-6 rounded-full bg-slate-200 text-slate-700 text-xs flex items-center justify-center font-extrabold">4</span>
+                <span>שירות וסיכום</span>
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- עמודה ראשית: שלבי השאלון -->
+            <div class="lg:col-span-8 space-y-6">
+
+                <!-- שלב 1: בדיקת תנאי סף -->
+                <section id="step-1" class="step-section bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                    <div class="mb-6">
+                        <span class="inline-block bg-indigo-50 text-indigo-700 font-bold text-xs px-3 py-1 rounded-full mb-2">שלב 1 מתוך 4</span>
+                        <h2 class="text-2xl font-extrabold text-slate-900">בדיקת תנאי סף לזכאות (תשפ"ז)</h2>
+                        <p class="text-slate-600 text-sm mt-1">לפי תקנון משרד החינוך, יש לעמוד בכל ארבעת תנאי הסף הבאים כדי להגיש בקשה.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- מסלול לימודים: רק תואר ראשון, הנדסאי וטכנאי, ומכינה -->
+                        <div>
+                            <label for="study-track" class="block text-sm font-bold text-slate-700 mb-2">
+                                1. מסלול לימודים לשנת תשפ"ז <span class="text-red-500">*</span>
+                            </label>
+                            <select id="study-track" onchange="handleTrackChange()"
+                                    class="w-full p-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 font-semibold focus:bg-white focus:border-indigo-500 transition">
+                                <option value="ba">תואר ראשון (מוסד מוכר ע"י המל"ג)</option>
+                                <option value="mechina">מכינה קדם-אקדמית / מכינה טכנולוגית</option>
+                                <option value="handasai">הנדסאי וטכנאי (מוסד מוכר ע"י מה"ט)</option>
+                            </select>
+                            <p class="text-xs text-slate-500 mt-1.5 flex items-center gap-1.5">
+                                <i class="fa-solid fa-circle-info text-indigo-500"></i>
+                                מלגת מיל-go מיועדת לסטודנטים במסלולי תואר ראשון, הנדסאים וטכנאים, ומכינות קדם-אקדמיות/טכנולוגיות מוכרות בלבד.
+                            </p>
+                        </div>
+
+                        <!-- היקף שכר לימוד דינמי לפי מסלול -->
+                        <div class="p-4 sm:p-5 bg-slate-50 rounded-2xl border border-slate-200 space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <label class="block text-sm font-bold text-slate-800">
+                                    2. האם היקף הלימודים השנתי שלך הוא לפחות 60% שכר לימוד מלא<span id="tuition-question-suffix"> (או 4 קורסים באו"פ)</span>? <span class="text-red-500">*</span>
+                                </label>
+                                <span id="tuition-threshold-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-indigo-100 text-indigo-900">
+                                    מינימום 60%: 7,322 ₪ (מתוך 12,203 ₪)
+                                </span>
+                            </div>
+
+                            <!-- בחירת תת-מסלול עבור הנדסאי וטכנאי -->
+                            <div id="handasai-subtrack-wrapper" class="hidden pt-1">
+                                <label for="handasai-subtrack" class="block text-xs font-bold text-slate-700 mb-1.5">
+                                    בחרו את מסלול הלימודים המדויק בהנדסאים / טכנאים:
+                                </label>
+                                <select id="handasai-subtrack" onchange="handleTrackChange()"
+                                        class="w-full p-3 bg-white border border-indigo-200 rounded-xl text-sm font-bold text-slate-800 focus:border-indigo-500 transition">
+                                    <option value="handasai_day">הנדסאי בוקר — שכ"ל מלא 9,160 ₪ (60% = 5,496 ₪ ומעלה)</option>
+                                    <option value="handasai_eve">הנדסאי משולב (ערב) — שכ"ל מלא 7,650 ₪ (60% = 4,590 ₪ ומעלה)</option>
+                                    <option value="technai_day">טכנאי בוקר — שכ"ל מלא 11,702 ₪ (60% = 7,022 ₪ ומעלה)</option>
+                                    <option value="technai_eve">טכנאי משולב (ערב) — שכ"ל מלא 9,739 ₪ (60% = 5,844 ₪ ומעלה)</option>
+                                </select>
+                            </div>
+
+                            <!-- פירוט הסכום והרף למסלול הנבחר -->
+                            <div id="tuition-amount-info" class="p-3.5 bg-white rounded-xl border border-indigo-100 text-xs text-slate-700 leading-relaxed space-y-1">
+                                <!-- מתעדכן דינמית לפי המסלול -->
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                                <label class="flex items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-400 transition">
+                                    <input type="radio" name="tuition_ok" value="yes" checked onchange="validateThresholds()" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500" />
+                                    <span id="tuition-yes-label" class="text-sm font-bold text-slate-800">כן (7,322 ₪ ומעלה ברכיבים אקדמיים)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-red-400 transition">
+                                    <input type="radio" name="tuition_ok" value="no" onchange="validateThresholds()" class="w-4 h-4 text-red-600 focus:ring-red-500" />
+                                    <span id="tuition-no-label" class="text-sm font-bold text-slate-800">לא (פחות מ-7,322 ₪)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- אזרחות / תושבות קבע -->
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                            <label class="block text-sm font-bold text-slate-800 mb-2">
+                                3. האם את/ה אזרח/ית ישראל או תושב/ת קבע? <span class="text-red-500">*</span>
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+                                <label class="flex items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-400 transition">
+                                    <input type="radio" name="citizen_ok" value="yes" checked onchange="validateThresholds()" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500" />
+                                    <span class="text-sm font-bold text-slate-800">כן (אזרח/ית או תושב/ת קבע)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-red-400 transition">
+                                    <input type="radio" name="citizen_ok" value="no" onchange="validateThresholds()" class="w-4 h-4 text-red-600 focus:ring-red-500" />
+                                    <span class="text-sm font-bold text-slate-800">לא</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- תואר/תעודה ראשונה -->
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200">
+                            <label class="block text-sm font-bold text-slate-800 mb-2">
+                                4. האם זהו התואר/תעודה הראשונה שלך (ללא תואר קודם או הסבת אקדמאים)? <span class="text-red-500">*</span>
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+                                <label class="flex items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-400 transition">
+                                    <input type="radio" name="no_prior_degree" value="yes" checked onchange="validateThresholds()" class="w-4 h-4 text-indigo-600 focus:ring-indigo-500" />
+                                    <span class="text-sm font-bold text-slate-800">כן (ללא תואר קודם)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-red-400 transition">
+                                    <input type="radio" name="no_prior_degree" value="no" onchange="validateThresholds()" class="w-4 h-4 text-red-600 focus:ring-red-500" />
+                                    <span class="text-sm font-bold text-slate-800">לא (מחזיק/ה בתואר או תעודה)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- התראת תנאי סף -->
+                        <div id="threshold-alert" class="hidden p-4 bg-red-50 border border-red-200 rounded-2xl text-red-800">
+                            <div class="font-bold text-sm flex items-center gap-2 mb-1">
+                                <i class="fa-solid fa-triangle-exclamation text-red-600"></i>
+                                <span>שים/י לב: קיימת אי-עמידה בתנאי הסף</span>
+                            </div>
+                            <ul id="threshold-reasons" class="list-disc list-inside text-xs space-y-1"></ul>
+                        </div>
+
+                        <div class="flex justify-end pt-2 no-print">
+                            <button type="button" onclick="goToStep(2)"
+                                    class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm transition flex items-center gap-2">
+                                <span>המשך לשלב 2: יישוב מגורים</span>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- שלב 2: אשכול סוציו-אקונומי (יישוב מגורים) -->
+                <section id="step-2" class="step-section hidden bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                    <div class="mb-6">
+                        <span class="inline-block bg-indigo-50 text-indigo-700 font-bold text-xs px-3 py-1 rounded-full mb-2">שלב 2 מתוך 4</span>
+                        <h2 class="text-2xl font-extrabold text-slate-900">מצב סוציו-אקונומי (עד 18 נקודות)</h2>
+                        <p class="text-slate-600 text-sm mt-1">בחרו את יישוב המגורים הקבוע שלכם (כולל כל 996 היישובים במועצות האזוריות לפי דירוג למ"ס 2021 המעודכן).</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- חיפוש יישוב -->
+                        <div id="locality-search-container" class="relative">
+                            <label for="locality-input" class="block text-sm font-bold text-slate-700 mb-2">
+                                יישוב מגורים קבוע (לפי ספח תעודת הזהות) <span class="text-red-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <input type="text" id="locality-input" autocomplete="off"
+                                       placeholder="הקלידו שם יישוב או שם מועצה אזורית (לדוגמה: תפרח, נתיבות, גוש עציון)..."
+                                       class="w-full p-3.5 pl-10 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 font-medium focus:bg-white focus:border-indigo-500 transition" />
+                                <button type="button" id="clear-locality" onclick="clearLocality()"
+                                        class="hidden absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+                            </div>
+                            <div id="locality-dropdown" class="hidden absolute z-30 w-full mt-1.5 bg-white border border-slate-200 rounded-xl shadow-xl max-h-64 overflow-y-auto"></div>
+                            <p id="locality-error" class="hidden text-red-600 text-xs font-semibold mt-1.5">
+                                <i class="fa-solid fa-circle-exclamation ml-1"></i> יש לבחור יישוב מתוך הרשימה כדי לחשב את הניקוד.
+                            </p>
+                        </div>
+
+                        <!-- בחירת שכונה / אזור סטטיסטי לערים גדולות -->
+                        <div id="sub-area-container" class="hidden p-4 bg-amber-50 border border-amber-200 rounded-xl">
+                            <label for="sub-area-select" class="block text-sm font-bold text-amber-900 mb-1.5">
+                                בחרו רובע / שכונה בעיר (לדיוק האשכול הסטטיסטי):
+                            </label>
+                            <select id="sub-area-select" onchange="handleSubAreaChange()"
+                                    class="w-full p-3 bg-white border border-amber-300 rounded-xl text-slate-800 font-medium"></select>
+                        </div>
+
+                        <!-- כרטיס יישוב נבחר -->
+                        <div id="selected-locality-card" class="hidden p-4 bg-gradient-to-l from-indigo-50 to-blue-50 border border-indigo-200 rounded-2xl flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-white text-indigo-600 flex items-center justify-center font-bold shadow-sm border border-indigo-100 shrink-0">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-semibold text-indigo-600" id="selected-locality-type">יישוב שנבחר</div>
+                                    <div class="font-extrabold text-slate-900 text-lg" id="selected-locality-name">-</div>
+                                    <div class="text-xs text-slate-500 mt-0.5" id="selected-locality-council"></div>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3 bg-white px-4 py-2 rounded-xl border border-indigo-100 shadow-sm">
+                                <div class="text-center border-l border-slate-100 pl-3">
+                                    <div class="text-[11px] text-slate-500 font-medium">אשכול למ"ס 2021</div>
+                                    <div class="font-extrabold text-slate-800 text-base" id="selected-locality-cluster">-</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-[11px] text-indigo-600 font-bold">ניקוד מיל-go</div>
+                                    <div class="font-extrabold text-indigo-700 text-lg" id="selected-locality-points">-</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-2 no-print">
+                            <button type="button" onclick="goToStep(1)"
+                                    class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition flex items-center gap-2">
+                                <i class="fa-solid fa-arrow-right"></i>
+                                <span>חזרה לשלב 1</span>
+                            </button>
+                            <button type="button" onclick="goToStep(3)"
+                                    class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm transition flex items-center gap-2">
+                                <span>המשך לשלב 3: הכנסות ומשפחה</span>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- שלב 3: הכנסות התא המשפחתי -->
+                <section id="step-3" class="step-section hidden bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                    <div class="mb-6">
+                        <span class="inline-block bg-indigo-50 text-indigo-700 font-bold text-xs px-3 py-1 rounded-full mb-2">שלב 3 מתוך 4</span>
+                        <h2 class="text-2xl font-extrabold text-slate-900">הכנסות משק הבית ונפשות (עד 40 נקודות)</h2>
+                        <p class="text-slate-600 text-sm mt-1">החישוב מותאם בדיוק למצב המשפחתי ולגיל הסטודנט/ית לפי כללי מיל-go.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- מצב ייחודי 1.10: סיוע אוטומטי מביטוח לאומי -->
+                        <div class="p-4 sm:p-5 rounded-2xl bg-emerald-50 border-2 border-emerald-200 space-y-2.5">
+                            <label class="flex items-start gap-3 cursor-pointer">
+                                <input type="checkbox" id="is-auto-btl" onchange="handleAutoBtlChange()" class="mt-1 w-5 h-5 text-emerald-600 rounded focus:ring-emerald-500 shrink-0" />
+                                <div class="space-y-1.5 text-xs sm:text-sm text-emerald-950">
+                                    <div class="font-extrabold text-sm sm:text-base text-emerald-900">
+                                        מצב ייחודי (סעיף 1.10): הגורם שלגביו נדרש אישור הכנסה מקבל אחת מהקצבאות הבאות מביטוח לאומי (זכאות למלוא ניקוד סעיף ההכנסות — 40 נק׳):
+                                    </div>
+                                    <ul class="list-disc list-inside space-y-0.5 text-emerald-900 font-semibold pr-1">
+                                        <li>הבטחת הכנסה</li>
+                                        <li>מזונות מביטוח לאומי</li>
+                                        <li>גמלת אזרח ותיק עם תוספת השלמת הכנסה</li>
+                                        <li>גמלת שארים עם תוספת השלמת הכנסה</li>
+                                    </ul>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div id="income-regular-fields" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div>
+                                <label for="family-status" class="block text-sm font-bold text-slate-700 mb-1.5">מצב משפחתי</label>
+                                <select id="family-status" onchange="handleFamilyUI()"
+                                        class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 font-medium">
+                                    <option value="single">רווק/ה (ללא ילדים)</option>
+                                    <option value="married">נשוי/אה (ללא ילדים)</option>
+                                    <option value="parent">הורה לילד/ים (רווק/ה או נשוי/אה)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="student-age" class="block text-sm font-bold text-slate-700 mb-1.5">גיל הסטודנט/ית</label>
+                                <input type="number" id="student-age" value="24" min="17" max="80" oninput="handleFamilyUI()"
+                                       class="w-full p-3 bg-slate-50 border border-slate-300 rounded-xl text-slate-800 font-bold" />
+                            </div>
+                            <div id="estranged-wrapper" class="flex items-end">
+                                <label class="w-full flex items-center gap-2.5 p-3 bg-amber-50 border border-amber-200 rounded-xl cursor-pointer">
+                                    <input type="checkbox" id="is-estranged" onchange="handleFamilyUI()" class="w-4 h-4 text-indigo-600 rounded" />
+                                    <span class="text-xs font-bold text-amber-950">נתק מוחלט מההורים</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div id="household-hint" class="p-3.5 rounded-xl bg-indigo-50/70 border border-indigo-100 text-xs text-indigo-950 font-medium leading-relaxed"></div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- בלוק נתוני הורים ואחים בבית (עד גיל 24) -->
+                            <div id="parents-fields" class="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-4">
+                                <div class="text-xs font-extrabold text-indigo-800 border-b border-slate-200 pb-1.5">נתוני תא ההורים</div>
+                                <div id="parents-count-wrapper">
+                                    <label for="parents-count" class="block text-xs font-bold text-slate-700 mb-1">מספר הורים בבית</label>
+                                    <select id="parents-count" onchange="recalculateAll()" class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-semibold">
+                                        <option value="2">2 הורים</option>
+                                        <option value="1">הורה 1 (משפחה חד-הורית)</option>
+                                        <option value="0">0 הורים (יתום משני הורים)</option>
+                                    </select>
+                                </div>
+                                <div id="siblings-wrapper">
+                                    <label for="siblings-count" class="block text-xs font-bold text-slate-700 mb-1">אחים/אחיות בבית עד גיל 24 (לא כולל הסטודנט/ית)</label>
+                                    <input type="number" id="siblings-count" value="0" min="0" max="15" oninput="recalculateAll()"
+                                           class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-bold" />
+                                </div>
+                                <div>
+                                    <label for="parents-income" class="block text-xs font-bold text-slate-700 mb-1">הכנסה חודשית ממוצעת של ההורים יחד (ש"ח ברוטו)</label>
+                                    <input type="number" id="parents-income" value="" placeholder="הזינו הכנסה חודשית ברוטו (ש״ח)" min="0" step="250" oninput="recalculateAll()"
+                                           class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-bold" />
+                                </div>
+                            </div>
+
+                            <!-- בלוק נתוני הסטודנט/ית, בן/בת זוג וילדים -->
+                            <div id="own-family-fields" class="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-4">
+                                <div class="text-xs font-extrabold text-emerald-800 border-b border-slate-200 pb-1.5">נתוני הסטודנט/ית ומשפחתו</div>
+                                <div id="student-income-wrapper">
+                                    <label for="student-income" class="block text-xs font-bold text-slate-700 mb-1">הכנסה חודשית של הסטודנט/ית (ש"ח ברוטו)</label>
+                                    <input type="number" id="student-income" value="" placeholder="הזינו הכנסה חודשית ברוטו (ש״ח)" min="0" step="100" oninput="recalculateAll()"
+                                           class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-bold" />
+                                </div>
+                                <div id="spouse-wrapper">
+                                    <label for="has-spouse" class="block text-xs font-bold text-slate-700 mb-1">בן/בת זוג בתא המשפחתי</label>
+                                    <select id="has-spouse" onchange="recalculateAll()" class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-semibold">
+                                        <option value="1">כן (נשוי/אה / ידוע/ה בציבור)</option>
+                                        <option value="0">ללא בן/בת זוג</option>
+                                    </select>
+                                </div>
+                                <div id="spouse-income-wrapper">
+                                    <label for="spouse-income" class="block text-xs font-bold text-slate-700 mb-1">הכנסה חודשית של בן/בת הזוג (ש"ח ברוטו)</label>
+                                    <input type="number" id="spouse-income" value="" placeholder="הזינו הכנסה חודשית ברוטו (ש״ח)" min="0" step="250" oninput="recalculateAll()"
+                                           class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-bold" />
+                                </div>
+                                <div id="children-wrapper">
+                                    <label for="children-count" class="block text-xs font-bold text-slate-700 mb-1">מספר ילדים של הסטודנט/ית</label>
+                                    <input type="number" id="children-count" value="0" min="0" max="15" oninput="recalculateAll()"
+                                           class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-bold" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- כרטיס פירוט חישוב ההכנסות -->
+                        <div class="p-4 bg-white rounded-2xl border border-indigo-200 space-y-2 shadow-sm">
+                            <div id="income-breakdown-details" class="space-y-1.5 text-xs text-slate-700"></div>
+                            <div class="flex justify-between text-base font-extrabold text-emerald-700 pt-2 border-t border-slate-100">
+                                <span>סה"כ ניקוד סעיף הכנסות:</span>
+                                <span id="income-pts-val">0 / 40 נק׳</span>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- הערת הבהרה לגבי עדכון תקנון מיל-go -->
+                        <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-950 font-medium leading-relaxed flex items-start gap-2">
+                            <i class="fa-solid fa-circle-info text-amber-600 mt-0.5 shrink-0"></i>
+                            <span>
+                                <strong>שימו לב:</strong> כך מתבצע החישוב כרגע בהתאם להנחיות המוכרות, וככל שיתקבל עדכון רשמי נוסף על ידי מיל-go — המחשבון יתוקן ויעודכן לאלתר.
+                            </span>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-2 no-print">
+                            <button type="button" onclick="goToStep(2)"
+                                    class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition flex items-center gap-2">
+                                <i class="fa-solid fa-arrow-right"></i>
+                                <span>חזרה לשלב 2</span>
+                            </button>
+                            <button type="button" onclick="goToStep(4)"
+                                    class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm transition flex items-center gap-2">
+                                <span>המשך לשלב 4: שירות ומסמכים</span>
+                                <i class="fa-solid fa-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- שלב 4: שירות צבאי, מילואים, נסיבות וצ'ק-ליסט מסמכים -->
+                <section id="step-4" class="step-section hidden bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-6">
+                    <div>
+                        <span class="inline-block bg-indigo-50 text-indigo-700 font-bold text-xs px-3 py-1 rounded-full mb-2">שלב 4 מתוך 4</span>
+                        <h2 class="text-2xl font-extrabold text-slate-900">שירות, מילואים, נסיבות ייחודיות ומסמכים (עד 42 נקודות)</h2>
+                        <p class="text-slate-600 text-sm mt-1">השלימו את הנתונים לקבלת הציון הסופי ורשימת המסמכים המדויקת להגשה.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <!-- שירות חובה / לאומי -->
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+                            <label for="service-months" class="block text-xs font-bold text-slate-800">שירות חובה (צבאי / לאומי / אזרחי)</label>
+                            <select id="service-months" onchange="recalculateAll()" class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-semibold">
+                                <option value="0" selected>0–10 חודשי שירות (0 נק׳)</option>
+                                <option value="15">11–20 חודשי שירות (7 נק׳)</option>
+                                <option value="24">21 חודשים ומעלה (10 נק׳)</option>
+                            </select>
+                        </div>
+
+                        <!-- מילואים: 1-7 ימים = 5 נקודות, 8+ ימים = 10 נקודות -->
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+                            <label for="reserve-days" class="block text-xs font-bold text-slate-800">שירות מילואים פעיל (15.12.25–16.12.26)</label>
+                            <select id="reserve-days" onchange="recalculateAll()" class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-semibold">
+                                <option value="0" selected>ללא ימי מילואים (0 נק׳)</option>
+                                <option value="5">1–7 ימי מילואים (5 נק׳)</option>
+                                <option value="10">8 ימי מילואים ומעלה (10 נק׳)</option>
+                            </select>
+                        </div>
+
+                        <!-- אזור עדיפות לאומית -->
+                        <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+                            <label for="national-priority" class="block text-xs font-bold text-slate-800">אזור עדיפות לאומית (2 נק׳)</label>
+                            <select id="national-priority" onchange="recalculateAll()" class="w-full p-2.5 bg-white border border-slate-300 rounded-xl text-sm font-semibold">
+                                <option value="no">לא גר/ה ולא לומד/ת באזור עדיפות (0 נק׳)</option>
+                                <option value="yes">מגורים או קמפוס ראשי באזור עדיפות (2 נק׳)</option>
+                            </select>
+                            <a href="https://www.gov.il/he/departments/dynamiccollectors/national-priority-list?skip=0&datasource_city_name=" target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-800 border border-indigo-200 text-xs font-bold transition">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <span>לחיפוש</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- נסיבות ייחודיות -->
+                    <div class="p-5 bg-slate-50 rounded-2xl border border-slate-200 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">נסיבות ייחודיות (עד 20 נקודות)</h3>
+                                <p class="text-xs text-slate-600 mt-0.5">האפשרויות מותאמות אוטומטית לגיל שהזנתם בשלב 3 (ניתן לעדכן כאן במידת הצורך)</p>
+                            </div>
+                            <span id="unique-pts-badge" class="text-xs font-extrabold px-3 py-1 rounded-full bg-indigo-100 text-indigo-800">0 / 20 נק׳</span>
+                        </div>
+
+                        <!-- סנכרון ובחירת גיל לנסיבות ייחודיות -->
+                        <div class="p-3.5 bg-white border border-indigo-100 rounded-xl flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-slate-800">
+                                <i class="fa-solid fa-user-clock text-indigo-600"></i>
+                                <span>קבוצת גיל לחישוב נסיבות ייחודיות:</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <select id="uc-age-group" onchange="handleUcAgeGroupChange()"
+                                        class="p-2 bg-slate-50 border border-slate-300 rounded-xl text-xs sm:text-sm font-bold text-indigo-950">
+                                    <option value="under30">סטודנט/ית עד גיל 30 (מתחת ל-30)</option>
+                                    <option value="over30">סטודנט/ית מעל גיל 30 (30 ומעלה)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- תיבות בחירה לסטודנט/ית עד גיל 30 -->
+                        <div id="uc-under30-box" class="space-y-2.5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-extrabold text-indigo-900 bg-indigo-50 px-2.5 py-1 rounded-lg">מצבים אישיים (סטודנט/ית עד גיל 30): מצב אחד = 9 נק׳ | 2 מצבים ומעלה = 14 נק׳</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-300 transition">
+                                    <input type="checkbox" id="uc-u30-dis" onchange="recalculateAll()" class="w-4 h-4 text-indigo-600 rounded shrink-0" />
+                                    <span class="text-sm font-semibold text-slate-800">נכות בשיעור שבין 20% ל-100%</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-300 transition">
+                                    <input type="checkbox" id="uc-u30-single-parent" onchange="recalculateAll()" class="w-4 h-4 text-indigo-600 rounded shrink-0" />
+                                    <span class="text-sm font-semibold text-slate-800">הורה יחיד עם ילדים (ילדים עד גיל 18)</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-300 transition">
+                                    <input type="checkbox" id="uc-u30-one-orphan" onchange="recalculateAll()" class="w-4 h-4 text-indigo-600 rounded shrink-0" />
+                                    <span class="text-sm font-semibold text-slate-800">יתום מהורה אחד</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-300 transition">
+                                    <input type="checkbox" id="uc-u30-lone-immigrant" onchange="recalculateAll()" class="w-4 h-4 text-indigo-600 rounded shrink-0" />
+                                    <span class="text-sm font-semibold text-slate-800">עולה חדש בודד מנותק קשר משני ההורים</span>
+                                </label>
+                            </div>
+                            <div class="pt-1">
+                                <label class="flex items-center gap-2.5 p-3 bg-amber-50/70 border border-amber-200 rounded-xl cursor-pointer">
+                                    <input type="checkbox" id="uc-orphan" onchange="recalculateAll()" class="w-4 h-4 text-indigo-600 rounded shrink-0" />
+                                    <span class="text-sm font-bold text-amber-950">יתום/ה משני ההורים עד גיל 30 (מזכה ב-20 נק׳ מלאות בסעיף זה)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- תיבות בחירה לסטודנט/ית מעל גיל 30 -->
+                        <div id="uc-over30-box" class="hidden space-y-2.5">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-extrabold text-indigo-900 bg-indigo-50 px-2.5 py-1 rounded-lg">מצבים אישיים (סטודנט/ית מעל גיל 30): מצב אחד = 9 נק׳ | 2 מצבים = 14 נק׳</span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-300 transition">
+                                    <input type="checkbox" id="uc-o30-dis" onchange="recalculateAll()" class="w-4 h-4 text-indigo-600 rounded shrink-0" />
+                                    <span class="text-sm font-semibold text-slate-800">נכות בשיעור שבין 20% ל-100%</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-200 rounded-xl cursor-pointer hover:border-indigo-300 transition">
+                                    <input type="checkbox" id="uc-o30-single-parent" onchange="recalculateAll()" class="w-4 h-4 text-indigo-600 rounded shrink-0" />
+                                    <span class="text-sm font-semibold text-slate-800">הורה יחיד עם ילדים (ילדים עד גיל 18)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- נכות בני משפחה — מותאם דינמית לקבוצת הגיל -->
+                        <div class="p-3.5 bg-white rounded-xl border border-slate-200 space-y-2">
+                            <label id="uc-family-dis-label" for="uc-family-dis" class="block text-xs sm:text-sm font-bold text-slate-800">
+                                נכות של בן משפחה מדרגה ראשונה (הורה, אח/ות, בן/בת זוג או ילד/ה):
+                            </label>
+                            <select id="uc-family-dis" onchange="recalculateAll()" class="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm font-semibold">
+                                <option value="0">ללא נכות מוכרת (0 נק׳)</option>
+                                <option value="3">נכות 20%–49% (3 נק׳)</option>
+                                <option value="6">נכות 50% ומעלה במצטבר (6 נק׳)</option>
+                            </select>
+                            <p id="uc-family-dis-hint" class="text-[11px] text-slate-500">
+                                מתחת לגיל 30: ניתן לבחור נכות של אחד מבני המשפחה (הורים, אחים, בן/בת זוג או ילדים) לפי אחוזי הנכות המוכרים.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- רשימת מסמכים אישית -->
+                    <div class="pt-4 border-t border-slate-200 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                                <h3 class="text-xl font-extrabold text-slate-900">צ'ק-ליסט מסמכים מותאם אישית להגשה</h3>
+                                <p class="text-xs text-slate-500">הרשימה מתעדכנת בזמן אמת בהתאם לנתונים שהזנתם</p>
+                            </div>
+                            <span id="docs-counter" class="text-xs font-extrabold px-3 py-1 rounded-full bg-emerald-100 text-emerald-900">0 מסמכים</span>
+                        </div>
+                        <div id="docs-list" class="space-y-2.5"></div>
+                    </div>
+
+                    <div class="flex items-center justify-between pt-2 no-print">
+                        <button type="button" onclick="goToStep(3)"
+                                class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition flex items-center gap-2">
+                            <i class="fa-solid fa-arrow-right"></i>
+                            <span>חזרה לשלב 3</span>
+                        </button>
+                        <button type="button" onclick="window.print()"
+                                class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition flex items-center gap-2">
+                            <i class="fa-solid fa-print"></i>
+                            <span>הדפסה / שמירה כ-PDF</span>
+                        </button>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- עמודה צדדית: כרטיס סיכום ניקוד חי -->
+            <aside class="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
+                <div class="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-6 shadow-xl space-y-5">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                        <span class="text-xs font-bold text-indigo-200">סיכום ניקוד משוער</span>
+                        <span id="sidebar-status-badge" class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+                            עומד/ת בתנאי הסף
+                        </span>
+                    </div>
+
+                    <div class="text-center py-2">
+                        <div class="text-5xl font-display font-extrabold text-emerald-400">
+                            <span id="sidebar-total-score">0</span><span class="text-xl text-slate-400 font-normal"> / 100</span>
+                        </div>
+                        <p class="text-xs text-slate-300 mt-2">ציון משוקלל משוער לפי תקנון מיל-go תשפ"ז</p>
+                    </div>
+
+                    <div class="space-y-3 text-sm">
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5">
+                            <span class="text-slate-300">הכנסה לנפש:</span>
+                            <strong id="sidebar-pts-income" class="text-white">0 / 40 נק׳</strong>
+                        </div>
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5">
+                            <span class="text-slate-300">אשכול למ"ס 2021:</span>
+                            <strong id="sidebar-pts-cluster" class="text-white">0 / 18 נק׳</strong>
+                        </div>
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5">
+                            <span class="text-slate-300">שירות חובה/לאומי:</span>
+                            <strong id="sidebar-pts-service" class="text-white">0 / 10 נק׳</strong>
+                        </div>
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5">
+                            <span class="text-slate-300">שירות מילואים:</span>
+                            <strong id="sidebar-pts-reserve" class="text-white">0 / 10 נק׳</strong>
+                        </div>
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-white/5">
+                            <span class="text-slate-300">עדיפות ונסיבות:</span>
+                            <strong id="sidebar-pts-extra" class="text-white">0 / 22 נק׳</strong>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 flex flex-col gap-2 no-print">
+                        <button type="button" onclick="copySummary()"
+                                class="w-full py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-regular fa-copy"></i>
+                            <span>העתקת סיכום ומסמכים</span>
+                        </button>
+                        <button type="button" onclick="resetAllCalculator()"
+                                class="w-full py-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 text-rose-200 border border-rose-400/30 font-bold text-xs transition flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-rotate-right"></i>
+                            <span>איפוס מלא של כל הנתונים</span>
+                        </button>
+                        <a href="https://chat.whatsapp.com/KAwPu9KNrnPF19razJZmIz" target="_blank" rel="noopener noreferrer"
+                           class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>הצטרפות לקהילת אפיקדמיה</span>
+                        </a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- פוטר -->
+    <footer class="bg-slate-900 text-slate-400 py-8 px-4 text-center text-xs sm:text-sm border-t border-slate-800 mt-12">
+        <div class="max-w-6xl mx-auto space-y-2">
+            <p class="font-bold text-slate-200">אפיקדמיה — המרכז להנגשת השכלה גבוהה ומלגות בישראל</p>
+            <p>המחשבון מבוסס על תקנון מלגת מיל-go (תשפ"ז) ועל מדד חברתי-כלכלי של הלשכה המרכזית לסטטיסטיקה (אשכול 2021, כולל כל 996 היישובים במועצות האזוריות מלוח 7).</p>
+        </div>
+    </footer>
+
+    <!-- הודעת טוסט -->
+    <div id="toast-box" style="display: none;" class="fixed bottom-5 left-5 z-50 bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-xl text-sm font-bold border border-slate-700"></div>
+
+    <!-- חלונית הצהרת נגישות (סגורה כברירת מחדל) -->
+    <div id="a11y-modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="a11y-modal-title"
+         onclick="if(event.target.id==='a11y-modal') closeA11yModal()"
+         class="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm p-4 items-center justify-center">
+        <div class="bg-white text-slate-900 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 space-y-4">
+            <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+                <h2 id="a11y-modal-title" class="text-xl font-extrabold text-slate-900">הצהרת נגישות — אפיקדמיה</h2>
+                <button type="button" onclick="closeA11yModal()" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold">✕</button>
+            </div>
+            <div class="text-sm text-slate-700 space-y-3 leading-relaxed">
+                <p>מחשבון זה הונגש בהתאם לתקן הישראלי ת"י 5568 ברמת AA כדי לאפשר לכל סטודנט וסטודנטית שימוש נוח, עצמאי ושוויוני.</p>
+                <ul class="list-disc list-inside space-y-1">
+                    <li>ניווט מקלדת מלא ותמיכה בקוראי מסך.</li>
+                    <li>סרגל נגישות עליון להגדלת טקסט, ניגודיות גבוהה והדגשת קישורים.</li>
+                    <li>התאמה מלאה למובייל, טאבלט ודסקטופ.</li>
+                </ul>
+            </div>
+            <div class="pt-3 border-t border-slate-100 flex justify-end">
+                <button type="button" onclick="closeA11yModal()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm">סגירה</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. STATE & CONSTANTS
+        // ==========================================
+        const state = {
+            currentStep: 1,
+            studyTrack: 'ba',
+            tuitionOk: true,
+            citizenOk: true,
+            noPriorDegree: true,
+            isEligible: true,
+            locality: null,
+            baseCluster: null,
+            effectiveCluster: null
+        };
+
+        const clusterPointsMap = {
+            1: 18, 2: 18, 3: 18,
+            4: 13, 5: 13,
+            6: 8,
+            7: 0, 8: 0, 9: 0, 10: 0
+        };
+
+        const subAreasDB = {
+            "ירושלים": [
+                { label: "ממוצע עירוני / שכונות חרדיות ומרכזיות (אשכול 2)", cluster: 2 },
+                { label: "שכונות צפון-מזרח / דרום-מזרח (אשכול 1)", cluster: 1 },
+                { label: "גילה / פסגת זאב / רמות (אשכול 4)", cluster: 4 },
+                { label: "בקעה / רחביה / בית הכרם / מלחה (אשכול 7)", cluster: 7 }
+            ],
+            "תל אביב - יפו": [
+                { label: "ממוצע עירוני / מרכז וצפון העיר (אשכול 8)", cluster: 8 },
+                { label: "יפו / שכונת התקווה / נווה שאנן (אשכול 4)", cluster: 4 },
+                { label: "יד אליהו / פלורנטין / ביצרון (אשכול 6)", cluster: 6 },
+                { label: "רמת אביב / צהלה / אפקה (אשכול 9)", cluster: 9 }
+            ],
+            "חיפה": [
+                { label: "ממוצע עירוני / נוווה שאנן / מרכז הכרמל (אשכול 6)", cluster: 6 },
+                { label: "הדר הכרמל / קריית חיים מערבית / חליסה (אשכול 3)", cluster: 3 },
+                { label: "אחוזה / דניה / רמת בגין (אשכול 8)", cluster: 8 }
+            ],
+            "באר שבע": [
+                { label: "ממוצע עירוני / שכונות ב', ג', ה', י\"א (אשכול 5)", cluster: 5 },
+                { label: "שכונה ד' / ג' (אזור הסטודנטים הוותיק) (אשכול 3)", cluster: 3 },
+                { label: "רמות / נאות לון / כלניות (אשכול 7)", cluster: 7 }
+            ],
+            "אשדוד": [
+                { label: "ממוצע עירוני / רובעים א'-ו', ח' (אשכול 4)", cluster: 4 },
+                { label: "רובע ז' / רובע ג' (אשכול 2)", cluster: 2 },
+                { label: "רובע י\"א / י\"ב / ט\"ו / סיטי (אשכול 6)", cluster: 6 }
+            ],
+            "פתח תקווה": [
+                { label: "ממוצע עירוני / מרכז העיר (אשכול 7)", cluster: 7 },
+                { label: "עמישב / הדר גנים / יוספטל (אשכול 4)", cluster: 4 },
+                { label: "אם המושבות / כפר גנים ג' (אשכול 8)", cluster: 8 }
+            ],
+            "נתניה": [
+                { label: "ממוצע עירוני / מרכז וצפון (אשכול 5)", cluster: 5 },
+                { label: "דורה / קריית נורדאו / חפציבה (אשכול 3)", cluster: 3 },
+                { label: "עיר ימים / פולג (אשכול 8)", cluster: 8 }
+            ]
+        };
+
+        // ==========================================
+        // 2. THRESHOLD VALIDATION (STEP 1)
+        // ==========================================
+        const tuitionRatesMap = {
+            ba: {
+                title: 'תואר ראשון (אקדמי)',
+                full: 12203,
+                min60: Math.ceil(12203 * 0.6), // 7,322 ₪
+                extraNote: 'או לפחות 4 קורסים אקדמיים באוניברסיטה הפתוחה.'
+            },
+            mechina: {
+                title: 'מכינה קדם-אקדמית',
+                full: 16490,
+                min60: Math.ceil(16490 * 0.6), // 9,894 ₪
+                extraNote: ''
+            },
+            handasai_day: {
+                title: 'הנדסאי בוקר',
+                full: 9160,
+                min60: Math.ceil(9160 * 0.6), // 5,496 ₪
+                extraNote: ''
+            },
+            handasai_eve: {
+                title: 'הנדסאי משולב (ערב)',
+                full: 7650,
+                min60: Math.ceil(7650 * 0.6), // 4,590 ₪
+                extraNote: ''
+            },
+            technai_day: {
+                title: 'טכנאי בוקר',
+                full: 11702,
+                min60: Math.ceil(11702 * 0.6), // 7,022 ₪
+                extraNote: ''
+            },
+            technai_eve: {
+                title: 'טכנאי משולב (ערב)',
+                full: 9739,
+                min60: Math.ceil(9739 * 0.6), // 5,844 ₪
+                extraNote: ''
+            }
+        };
+
+        function handleTrackChange() {
+            const track = document.getElementById('study-track').value;
+            const subtrackWrapper = document.getElementById('handasai-subtrack-wrapper');
+            const suffixEl = document.getElementById('tuition-question-suffix');
+
+            let rateKey = track;
+            if (track === 'handasai') {
+                subtrackWrapper.classList.remove('hidden');
+                rateKey = document.getElementById('handasai-subtrack').value;
+                suffixEl.textContent = '';
+            } else {
+                subtrackWrapper.classList.add('hidden');
+                suffixEl.textContent = track === 'ba' ? ' (או 4 קורסים באו"פ)' : '';
+            }
+
+            const info = tuitionRatesMap[rateKey] || tuitionRatesMap.ba;
+            const fullStr = info.full.toLocaleString('he-IL');
+            const minStr = info.min60.toLocaleString('he-IL');
+
+            document.getElementById('tuition-threshold-badge').textContent = `מינימום 60%: ${minStr} ₪ (מתוך ${fullStr} ₪)`;
+            document.getElementById('tuition-yes-label').textContent = `כן (${minStr} ₪ ומעלה ברכיבים אקדמיים)`;
+            document.getElementById('tuition-no-label').textContent = `לא (פחות מ-${minStr} ₪)`;
+
+            document.getElementById('tuition-amount-info').innerHTML = `
+                <div class="font-bold text-indigo-950">
+                    חישוב עבור <span class="underline">${info.title}</span>: שכר לימוד שנתי מלא הינו <strong>${fullStr} ₪</strong>, ולכן רף ה-60% הוא <strong>${minStr} ₪</strong>${info.extraNote ? ` (${info.extraNote})` : ''}.
+                </div>
+                <div class="text-[11px] text-slate-600">
+                    * נלקחים בחשבון רק רכיבי שכר אקדמיים (ללא תוספות, שיפויים, מבואות, קורסי אנגלית ו/או קורסים לא אקדמיים, קורסים חוזרים).
+                </div>
+            `;
+
+            validateThresholds();
+        }
+
+        function validateThresholds() {
+            const track = document.getElementById('study-track').value;
+            const tuitionOk = document.querySelector('input[name="tuition_ok"]:checked').value === 'yes';
+            const citizenOk = document.querySelector('input[name="citizen_ok"]:checked').value === 'yes';
+            const noPriorDegree = document.querySelector('input[name="no_prior_degree"]:checked').value === 'yes';
+
+            state.studyTrack = track;
+            state.tuitionOk = tuitionOk;
+            state.citizenOk = citizenOk;
+            state.noPriorDegree = noPriorDegree;
+
+            let rateKey = track === 'handasai' ? document.getElementById('handasai-subtrack').value : track;
+            const info = tuitionRatesMap[rateKey] || tuitionRatesMap.ba;
+
+            const reasons = [];
+            if (!tuitionOk) reasons.push(`היקף הלימודים נמוך מ-60% שכר לימוד שנתי (${info.min60.toLocaleString('he-IL')} ₪ מתוך ${info.full.toLocaleString('he-IL')} ₪ עבור ${info.title}).`);
+            if (!citizenOk) reasons.push("המלגה מיועדת לאזרחי ישראל או תושבי קבע בלבד.");
+            if (!noPriorDegree) reasons.push("סטודנטים שכבר מחזיקים בתואר אקדמי או בתעודה מקבילה אינם זכאים.");
+
+            state.isEligible = reasons.length === 0;
+            const alertBox = document.getElementById('threshold-alert');
+            const reasonsList = document.getElementById('threshold-reasons');
+            if (!state.isEligible) {
+                alertBox.classList.remove('hidden');
+                reasonsList.innerHTML = reasons.map(r => `<li>${r}</li>`).join('');
+            } else {
+                alertBox.classList.add('hidden');
+            }
+
+            recalculateAll();
+        }
+
+        // ==========================================
+        // 3. LOCALITIES DATABASE (CITIES + ALL 996 CBS TABLE 7 LOCALITIES)
+        // ==========================================
+        const municipalLocalities = [
+            { name: "מודיעין עילית", cluster: 1, council: "עירייה" },
+            { name: "ביתר עילית", cluster: 1, council: "עירייה" },
+            { name: "ג'סר א-זרקא", cluster: 1, council: "מועצה מקומית" },
+            { name: "תל שבע", cluster: 1, council: "מועצה מקומית" },
+            { name: "ערערה-בנגב", cluster: 1, council: "מועצה מקומית" },
+            { name: "כסיפה", cluster: 1, council: "מועצה מקומית" },
+            { name: "שגב-שלום", cluster: 1, council: "מועצה מקומית" },
+            { name: "חורה", cluster: 1, council: "מועצה מקומית" },
+            { name: "לקיה", cluster: 1, council: "מועצה מקומית" },
+            { name: "עמנואל", cluster: 1, council: "מועצה מקומית" },
+            { name: "רכסים", cluster: 1, council: "מועצה מקומית" },
+            { name: "אלעד", cluster: 2, council: "עירייה" },
+            { name: "בני ברק", cluster: 2, council: "עירייה" },
+            { name: "רהט", cluster: 2, council: "עירייה" },
+            { name: "אום אל-פחם", cluster: 2, council: "עירייה" },
+            { name: "ירושלים", cluster: 2, council: "עירייה", hasSubAreas: true },
+            { name: "בית שמש", cluster: 2, council: "עירייה" },
+            { name: "צפת", cluster: 2, council: "עירייה" },
+            { name: "חצור הגלילית", cluster: 2, council: "מועצה מקומית" },
+            { name: "כפר מנדא", cluster: 2, council: "מועצה מקומית" },
+            { name: "כפר כנא", cluster: 2, council: "מועצה מקומית" },
+            { name: "יפיע", cluster: 2, council: "מועצה מקומית" },
+            { name: "ריינה", cluster: 2, council: "מועצה מקומית" },
+            { name: "טורעאן", cluster: 2, council: "מועצה מקומית" },
+            { name: "עין מאהל", cluster: 2, council: "מועצה מקומית" },
+            { name: "עילוט", cluster: 2, council: "מועצה מקומית" },
+            { name: "פוריידיס", cluster: 2, council: "מועצה מקומית" },
+            { name: "בסמת טבעון", cluster: 2, council: "מועצה מקומית" },
+            { name: "ביר אל-מכסור", cluster: 2, council: "מועצה מקומית" },
+            { name: "בועיינה-נוג'ידאת", cluster: 2, council: "מועצה מקומית" },
+            { name: "ג'דיידה-מכר", cluster: 2, council: "מועצה מקומית" },
+            { name: "דייר אל-אסד", cluster: 2, council: "מועצה מקומית" },
+            { name: "מג'ד אל-כרום", cluster: 2, council: "מועצה מקומית" },
+            { name: "נחף", cluster: 2, council: "מועצה מקומית" },
+            { name: "שעב", cluster: 2, council: "מועצה מקומית" },
+            { name: "כאבול", cluster: 2, council: "מועצה מקומית" },
+            { name: "טמרה", cluster: 3, council: "עירייה" },
+            { name: "סח'נין", cluster: 3, council: "עירייה" },
+            { name: "עראבה", cluster: 3, council: "עירייה" },
+            { name: "טייבה", cluster: 3, council: "עירייה" },
+            { name: "קלנסווה", cluster: 3, council: "עירייה" },
+            { name: "כפר קאסם", cluster: 3, council: "עירייה" },
+            { name: "באקה אל-גרבייה", cluster: 3, council: "עירייה" },
+            { name: "נצרת", cluster: 3, council: "עירייה" },
+            { name: "שפרעם", cluster: 3, council: "עירייה" },
+            { name: "מגאר", cluster: 3, council: "עירייה" },
+            { name: "נתיבות", cluster: 3, council: "עירייה" },
+            { name: "אופקים", cluster: 3, council: "עירייה" },
+            { name: "ערד", cluster: 3, council: "עירייה" },
+            { name: "ירוחם", cluster: 3, council: "מועצה מקומית" },
+            { name: "קריית מלאכי", cluster: 3, council: "עירייה" },
+            { name: "עכו", cluster: 3, council: "עירייה" },
+            { name: "טבריה", cluster: 3, council: "עירייה" },
+            { name: "קריית שמונה", cluster: 4, council: "עירייה" },
+            { name: "שלומי", cluster: 4, council: "מועצה מקומית" },
+            { name: "מעלות-תרשיחא", cluster: 4, council: "עירייה" },
+            { name: "נוף הגליל", cluster: 4, council: "עירייה" },
+            { name: "מגדל העמק", cluster: 4, council: "עירייה" },
+            { name: "בית שאן", cluster: 4, council: "עירייה" },
+            { name: "טירת כרמל", cluster: 4, council: "עירייה" },
+            { name: "אור עקיבא", cluster: 4, council: "עירייה" },
+            { name: "לוד", cluster: 4, council: "עירייה" },
+            { name: "רמלה", cluster: 4, council: "עירייה" },
+            { name: "שדרות", cluster: 4, council: "עירייה" },
+            { name: "דימונה", cluster: 4, council: "עירייה" },
+            { name: "מצפה רמון", cluster: 4, council: "מועצה מקומית" },
+            { name: "אשדוד", cluster: 4, council: "עירייה", hasSubAreas: true },
+            { name: "אשקלון", cluster: 4, council: "עירייה" },
+            { name: "קריית גת", cluster: 4, council: "עירייה" },
+            { name: "יבנאל", cluster: 4, council: "מועצה מקומית" },
+            { name: "קריית ארבע", cluster: 4, council: "מועצה מקומית" },
+            { name: "ג'לג'וליה", cluster: 4, council: "מועצה מקומית" },
+            { name: "כפר ברא", cluster: 4, council: "מועצה מקומית" },
+            { name: "טירה", cluster: 4, council: "עירייה" },
+            { name: "דאלית אל-כרמל", cluster: 4, council: "מועצה מקומית" },
+            { name: "עספיא", cluster: 4, council: "מועצה מקומית" },
+            { name: "ירכא", cluster: 4, council: "מועצה מקומית" },
+            { name: "ג'וליס", cluster: 4, council: "מועצה מקומית" },
+            { name: "אבו סנאן", cluster: 4, council: "מועצה מקומית" },
+            { name: "כפר יאסיף", cluster: 4, council: "מועצה מקומית" },
+            { name: "מזרעה", cluster: 4, council: "מועצה מקומית" },
+            { name: "דייר חנא", cluster: 3, council: "מועצה מקומית" },
+            { name: "עיילבון", cluster: 4, council: "מועצה מקומית" },
+            { name: "דבורייה", cluster: 4, council: "מועצה מקומית" },
+            { name: "אכסאל", cluster: 3, council: "מועצה מקומית" },
+            { name: "שבלי - אום אל-גנם", cluster: 3, council: "מועצה מקומית" },
+            { name: "כעביה-טבאש-חג'אג'רה", cluster: 3, council: "מועצה מקומית" },
+            { name: "זרזיר", cluster: 3, council: "מועצה מקומית" },
+            { name: "בסמה", cluster: 3, council: "מועצה מקומית" },
+            { name: "מעלה עירון", cluster: 2, council: "מועצה מקומית" },
+            { name: "ערערה", cluster: 3, council: "מועצה מקומית" },
+            { name: "כפר קרע", cluster: 4, council: "מועצה מקומית" },
+            { name: "ג'ת", cluster: 4, council: "מועצה מקומית" },
+            { name: "זמר", cluster: 3, council: "מועצה מקומית" },
+            { name: "אבו גוש", cluster: 3, council: "מועצה מקומית" },
+            { name: "בית ג'ן", cluster: 4, council: "מועצה מקומית" },
+            { name: "חורפיש", cluster: 4, council: "מועצה מקומית" },
+            { name: "פקיעין (בוקייעה)", cluster: 4, council: "מועצה מקומית" },
+            { name: "כסרא-סמיע", cluster: 3, council: "מועצה מקומית" },
+            { name: "יאנוח-ג'ת", cluster: 3, council: "מועצה מקומית" },
+            { name: "סאג'ור", cluster: 4, council: "מועצה מקומית" },
+            { name: "ראמה", cluster: 4, council: "מועצה מקומית" },
+            { name: "מג'דל שמס", cluster: 4, council: "מועצה מקומית" },
+            { name: "בוקעאתא", cluster: 3, council: "מועצה מקומית" },
+            { name: "מסעדה", cluster: 3, council: "מועצה מקומית" },
+            { name: "עין קנייא", cluster: 4, council: "מועצה מקומית" },
+            { name: "ע'ג'ר", cluster: 3, council: "מועצה מקומית" },
+            { name: "טובא-זנגרייה", cluster: 3, council: "מועצה מקומית" },
+            { name: "קריית ים", cluster: 5, council: "עירייה" },
+            { name: "עפולה", cluster: 5, council: "עירייה" },
+            { name: "כרמיאל", cluster: 5, council: "עירייה" },
+            { name: "נהריה", cluster: 5, council: "עירייה" },
+            { name: "נתניה", cluster: 5, council: "עירייה", hasSubAreas: true },
+            { name: "בת ים", cluster: 5, council: "עירייה" },
+            { name: "חריש", cluster: 5, council: "עירייה" },
+            { name: "באר שבע", cluster: 5, council: "עירייה", hasSubAreas: true },
+            { name: "אילת", cluster: 5, council: "עירייה" },
+            { name: "אריאל", cluster: 5, council: "עירייה" },
+            { name: "מעלה אדומים", cluster: 5, council: "עירייה" },
+            { name: "קצרין", cluster: 5, council: "מועצה מקומית" },
+            { name: "מטולה", cluster: 6, council: "מועצה מקומית" },
+            { name: "יסוד המעלה", cluster: 6, council: "מועצה מקומית" },
+            { name: "ראש פינה", cluster: 7, council: "מועצה מקומית" },
+            { name: "מגדל", cluster: 5, council: "מועצה מקומית" },
+            { name: "כפר תבור", cluster: 7, council: "מועצה מקומית" },
+            { name: "אילניה", cluster: 6, council: "יישוב קהילתי" },
+            { name: "רמת ישי", cluster: 7, council: "מועצה מקומית" },
+            { name: "קריית טבעון", cluster: 8, council: "מועצה מקומית" },
+            { name: "יקנעם עילית", cluster: 7, council: "עירייה" },
+            { name: "זכרון יעקב", cluster: 8, council: "מועצה מקומית" },
+            { name: "בנימינה-גבעת עדה", cluster: 8, council: "מועצה מקומית" },
+            { name: "פרדס חנה-כרכור", cluster: 7, council: "מועצה מקומית" },
+            { name: "חדרה", cluster: 6, council: "עירייה" },
+            { name: "קריית אתא", cluster: 6, council: "עירייה" },
+            { name: "קריית ביאליק", cluster: 6, council: "עירייה" },
+            { name: "קריית מוצקין", cluster: 6, council: "עירייה" },
+            { name: "נשר", cluster: 6, council: "עירייה" },
+            { name: "חיפה", cluster: 6, council: "עירייה", hasSubAreas: true },
+            { name: "אור יהודה", cluster: 6, council: "עירייה" },
+            { name: "חולון", cluster: 6, council: "עירייה" },
+            { name: "רחובות", cluster: 6, council: "עירייה" },
+            { name: "גבעת שמואל", cluster: 7, council: "עירייה" },
+            { name: "ראש העין", cluster: 7, council: "עירייה" },
+            { name: "פתח תקווה", cluster: 7, council: "עירייה", hasSubAreas: true },
+            { name: "ראשון לציון", cluster: 7, council: "עירייה" },
+            { name: "יבנה", cluster: 7, council: "עירייה" },
+            { name: "גדרה", cluster: 7, council: "מועצה מקומית" },
+            { name: "גן יבנה", cluster: 7, council: "מועצה מקומית" },
+            { name: "מזכרת בתיה", cluster: 8, council: "מועצה מקומית" },
+            { name: "קריית עקרון", cluster: 5, council: "מועצה מקומית" },
+            { name: "באר יעקב", cluster: 7, council: "עירייה" },
+            { name: "נס ציונה", cluster: 8, council: "עירייה" },
+            { name: "מודיעין-מכבים-רעות", cluster: 8, council: "עירייה" },
+            { name: "שוהם", cluster: 9, council: "מועצה מקומית" },
+            { name: "גבעתיים", cluster: 8, council: "עירייה" },
+            { name: "רמת גן", cluster: 8, council: "עירייה" },
+            { name: "תל אביב - יפו", cluster: 8, council: "עירייה", hasSubAreas: true },
+            { name: "הרצליה", cluster: 8, council: "עירייה" },
+            { name: "רמת השרון", cluster: 9, council: "עירייה" },
+            { name: "רעננה", cluster: 8, council: "עירייה" },
+            { name: "כפר סבא", cluster: 8, council: "עירייה" },
+            { name: "הוד השרון", cluster: 8, council: "עירייה" },
+            { name: "קריית אונו", cluster: 8, council: "עירייה" },
+            { name: "יהוד-מונוסון", cluster: 8, council: "עירייה" },
+            { name: "גני תקווה", cluster: 8, council: "עירייה" },
+            { name: "סביון", cluster: 10, council: "מועצה מקומית" },
+            { name: "כפר שמריהו", cluster: 10, council: "מועצה מקומית" },
+            { name: "אבן יהודה", cluster: 8, council: "מועצה מקומית" },
+            { name: "תל מונד", cluster: 8, council: "מועצה מקומית" },
+            { name: "קדימה-צורן", cluster: 8, council: "מועצה מקומית" },
+            { name: "פרדסיה", cluster: 8, council: "מועצה מקומית" },
+            { name: "כפר יונה", cluster: 7, council: "עירייה" },
+            { name: "אליכין", cluster: 6, council: "מועצה מקומית" },
+            { name: "מבשרת ציון", cluster: 8, council: "מועצה מקומית" },
+            { name: "הר אדר", cluster: 9, council: "מועצה מקומית" },
+            { name: "גבעת זאב", cluster: 6, council: "מועצה מקומית" },
+            { name: "אפרת", cluster: 7, council: "מועצה מקומית" },
+            { name: "בית אל", cluster: 5, council: "מועצה מקומית" },
+            { name: "קדומים", cluster: 6, council: "מועצה מקומית" },
+            { name: "קרני שומרון", cluster: 6, council: "מועצה מקומית" },
+            { name: "אלפי מנשה", cluster: 7, council: "מועצה מקומית" },
+            { name: "אורנית", cluster: 8, council: "מועצה מקומית" },
+            { name: "אלקנה", cluster: 7, council: "מועצה מקומית" },
+            { name: "עומר", cluster: 9, council: "מועצה מקומית" },
+            { name: "להבים", cluster: 9, council: "מועצה מקומית" },
+            { name: "מיתר", cluster: 8, council: "מועצה מקומית" },
+            { name: "כפר ורדים", cluster: 8, council: "מועצה מקומית" },
+            { name: "מעיליא", cluster: 5, council: "מועצה מקומית" },
+            { name: "פסוטה", cluster: 4, council: "מועצה מקומית" },
+            { name: "כפר כמא", cluster: 5, council: "מועצה מקומית" },
+            { name: "אזור", cluster: 6, council: "מועצה מקומית" },
+            { name: "בית דגן", cluster: 7, council: "מועצה מקומית" },
+            { name: "כוכב יאיר", cluster: 9, council: "מועצה מקומית" },
+            { name: "צור יגאל", cluster: 9, council: "מועצה מקומית (כוכב יאיר)" }
+        ];
+
+        // כל 996 היישובים במועצות האזוריות מלוח 7 של למ"ס 2021
+        const table7Clusters = {
+            1: [
+                "תרבין א-צאנע", "ביר הדאג'", "איבים", "אבו תלול", "סעווה", "אום בטין", "מכחול", "הודיות",
+                "קצר א-סר", "ערב אל נעים", "תפרח", "מבואות ים", "קוממיות", "דמיידה", "אל סייד", "אבו קורינאת"
+            ],
+            2: [
+                "נאות סמדר", "ראס עלי", "כנות", "בית אלפא", "עיינות", "כפר זוהרים", "אל-עזי", "כדיתה",
+                "כוכב יעקב", "כפר הנוער הדתי", "בית חלקיה", "יסודות", "רומאנה", "עוזייר", "משמר העמק",
+                "פני חבר", "אבטין", "קבוצת יבנה", "ברעם"
+            ],
+            3: [
+                "כפר סילבר", "ח'ואלד", "מירון", "משכיות", "נווה", "גלעד (אבן יצחק)", "סואעד (חמרייה)",
+                "מעגן מיכאל", "בית צבי", "טמרה (יזרעאל)", "חמרה", "גורן", "כוחלה", "רומת הייב",
+                "עין נקובא", "סמר", "מעלה עמוס", "חוסנייה", "אלוני יצחק", "מנשית זבדה", "מתתיהו",
+                "מוקייבלה", "נחליאל", "יטבתה", "אור הגנוז", "קריית יערים (מוסד)", "בת עין", "אספר",
+                "דריג'את", "סלמה", "יצהר", "בארי", "ראס אל-עין", "נאעורה", "עראמשה", "ייט\"ב",
+                "דחי", "איתמר", "טייבה (בעמק)", "כרם יבנה (ישיבה)", "בית רבן", "עין חוד",
+                "עין כרם-בי\"ס חקלאי", "מאיר שפיה", "כפר מצר", "חמאם"
+            ],
+            4: [
+                "רמת רחל", "יושיביה", "לביא", "בן שמן (כפר נוער)", "כפר פינס", "שדה אליהו", "ברכה",
+                "עוצם", "מעלה לבונה", "כדורי", "אליפז", "שייח' דנון", "קשת", "מבואות יריחו", "סאסא",
+                "ניין", "שומרייה", "עין ראפה", "ניצנה (קהילת חינוך)", "סולם", "נעורים", "רמת יוחנן",
+                "כפר גלים", "חספין", "מגדל עוז", "עלומים", "כמאנה", "גני מודיעין", "גן שמואל",
+                "מבוא מודיעים", "גבע", "רוויה", "עין חרוד (איחוד)", "ניר עציון", "עברון", "כפר תפוח",
+                "בני נצרים", "ברקת", "מעון", "יזרעאל", "רותם", "שער הגולן", "טירת צבי", "שבי שומרון",
+                "בארות יצחק", "בית ברל", "עין אל-אסד", "אלון מורה", "גבע בנימין", "מצפה יריחו",
+                "כפר עציון", "אלוני הבשן", "תירוש", "אל-עריאן", "נטור", "צאלים", "כפר חב\"ד",
+                "כפר גדעון", "כוכב השחר", "עטרת", "אחיעזר", "אלומה", "שילה", "עין השופט", "מייסר",
+                "בר יוחאי", "אדירים", "עלי", "יגור", "שדות ים"
+            ],
+            5: [
+                "קטורה", "אליקים", "מבוא דותן", "עתניאל", "עלמה", "תלמים", "צובה", "שעלבים", "גדיש",
+                "טפחות", "תלם", "חצרים", "הזורעים", "בית מאיר", "רביבים", "כפר זיתים", "זרועה",
+                "נגוהות", "נוב", "איתן", "חלץ", "אילות", "מרחב עם", "מבוא חורון", "אבן שמואל",
+                "חרמש", "סנדלה", "מדרשת רופין", "בירייה", "חגי", "יונתן", "פורת", "רביד",
+                "אום אל-קוטוף", "מיצר", "שדה עוזיהו", "עמיחי", "ישעי", "כרם שלום", "זבדיאל", "חמדת",
+                "ניצן ב'", "שלווה", "טלמון", "עין הנצי\"ב", "חולית", "כפר שמאי", "זרחיה", "שבי דרום",
+                "גלגל", "האון", "כרמל", "עין המפרץ", "שפר", "רמת מגשימים", "נוקדים", "ברכיה",
+                "פקיעין חדשה", "עינב", "עגור", "מירב", "אבני חפץ", "שדות מיכה", "יד השמונה",
+                "כנרת (קבוצה)", "נועם", "שובה", "נחם", "אחיסמך", "שלומית", "נווה צוף", "כפר גלעדי",
+                "סעד", "יפית", "בית שקמה", "כרמי צור", "זנוח", "מעברות", "מגן", "עזה", "מעלה מכמש",
+                "בני יהודה", "אדורה", "רווחה", "יגל", "ניצן", "משאבי שדה", "מעלה גלבוע", "אורים",
+                "שמעה", "דלתון", "יד בנימין", "מצדות יהודה", "פסגות", "ספיר", "גדעונה", "נחלים",
+                "כפר חושן", "נווה מיכאל", "סוסיה", "תקוע", "עין שמר", "ניר עוז", "שדה בוקר",
+                "כפר יעבץ", "אחוזם", "רבבה"
+            ],
+            6: [
+                "עין גב", "מלילות", "שדה דוד", "רחוב", "אמציה", "עמקה", "חיננית", "אשבל", "שוקדה",
+                "שרשרת", "צבעון", "לפידות", "מחסיה", "מגן שאול", "שיבולים", "מגדלים", "כפר רופין",
+                "בית זרע", "כסלון", "אחיהוד", "גיתית", "בן זכאי", "נווה איתן", "אבנת", "תושייה",
+                "כליל", "אבשלום", "ירדנה", "מחולה", "רחלים", "אליפלט", "בית הגדי", "מנחמיה",
+                "שדמות מחולה", "הזורע", "כפר הרא\"ה", "פורייה - נווה עובד", "עפרה", "קריית נטפים",
+                "קלע", "אבני איתן", "תל יוסף", "מסילות", "יראון", "שושנת העמקים", "יערה", "מתת",
+                "בית העמק", "שתולה", "עין גדי", "מרכז שפירא", "רעים", "משען", "מלאה", "דלייה",
+                "בית יוסף", "הודייה", "דולב", "ברוכין", "משואות יצחק", "גבעת עוז", "זיתן", "כמהין",
+                "נצר חזני", "שער העמקים", "זמרת", "אדרת", "דגניה א'", "נופים", "מנוחה", "חבר",
+                "שדי תרומות", "כרמי קטיף", "עין חרוד (מאוחד)", "חזון", "כפר מסריק", "אמירים",
+                "פדויים", "עין צורים", "חוקוק", "בני דקלים", "נוגה", "אלקוש", "רימונים", "עבדון",
+                "גפן", "מסדה", "זוהר", "אשלים", "פרזון", "אביבים", "ריחאנייה", "לוטן", "פטיש",
+                "מעגלים", "בית רימון", "ינון", "שלוחות", "שמיר", "כפר הנשיא", "תלמי ביל\"ו", "גבולות",
+                "עזריקם", "שתולים", "מזרע", "ניר יפה", "ניר יצחק", "לוזית", "חוסן", "אומן",
+                "גבעולים", "נחל עוז", "חפץ חיים", "רתמים", "כלנית", "גאולי תימן", "זכריה", "אלון שבות",
+                "דוב\"ב", "גינוסר", "בטחה", "עין השלושה", "בית עריף", "מצר", "אבירים", "ורד יריחו",
+                "מלכייה", "יכיני", "הררית", "פעמי תש\"ז", "חדיד", "גרופית", "טנא", "הרדוף",
+                "אשדות יעקב (מאוחד)", "צלפון", "ראש צורים", "שחרות", "אשתאול", "גונן", "מצפה אילן",
+                "אביטל", "מנרה", "גבעתי", "שדה צבי", "יציץ", "גיתה", "בר גיורא", "רנן", "פדואל",
+                "בית הערבה", "נופך", "כפר חרוב", "כפר חסידים ב'", "נטע", "אורטל", "יובל", "דגניה ב'",
+                "מצפה שלם", "אלמוג", "נטועה", "מרגליות", "חמ\"ד", "מסלול", "משמר השרון", "יקיר",
+                "עין זיוון", "ברוש", "חד-נס", "עין יעקב", "באר גנים", "שזור", "תרום", "אדמית",
+                "רמת הכובש", "תנובות", "ניר גלים", "משגב עם", "שקד", "עזריה", "תל קציר", "שדה יעקב",
+                "ברק", "פורייה - כפר עבודה", "משמר הירדן", "צוחר", "כפר חנניה", "ורדון", "עץ אפרים",
+                "בני ראם", "תלמי אליהו", "תעוז", "דישון", "שפיים", "מרחביה (קיבוץ)", "גשור",
+                "ניר דוד (תל עמל)", "אלעזר", "עלי זהב", "באר מילכה", "נהורה", "שדה אילן", "גזית",
+                "דפנה", "אלי-עד", "נאות גולן", "גבעת חיים (מאוחד)", "חצבה", "עזריאל", "כפר מימון",
+                "גורנות הגליל", "שפיר", "נחלה", "כרם בן זמרה", "תל תאומים", "חפצי-בה", "קדר",
+                "מדרך עוז", "אלישמע", "גני טל", "כפר רוזנואלד (זרעית)", "מרום גולן", "אלישיב",
+                "עמיר", "אפיק", "מיטב", "מעגן", "כפר בלום", "מחניים", "גדות", "ניר עקיבא", "בקוע",
+                "גזר", "בית השיטה", "אורה", "איילת השחר", "כיסופים", "בית חורון", "אבן מנחם",
+                "נעלה", "שחר", "אפיקים", "אניעם", "גבעת יואב", "ירחיב", "דקל", "יד רמב\"ם",
+                "אשדות יעקב (איחוד)", "כברי", "לוטם", "בית קשת", "נווה אור", "חולתה", "נחושה", "עין דור"
+            ],
+            7: [
+                "פתחיה", "ארבל", "אשבול", "אל-רום", "גלאון", "מדרשת בן גוריון", "מבוא חמה", "רגבים",
+                "צוריאל", "נווה דניאל", "אלונים", "נירים", "נאות הכיכר", "עמיעד", "צפרייה", "חמדיה",
+                "מכורה", "צורעה", "פדיה", "מורשת", "מצליח", "נאות מרדכי", "חרשים", "טירת יהודה",
+                "פורייה עילית", "עין יהב", "נהלל", "משואה", "להבות הבשן", "מבטחים", "נווה ימין",
+                "צרופה", "מבועים", "נען", "לבנים", "צוקים", "עלמון", "אחיטוב", "באר אורה", "חצב",
+                "גילת", "קדרים", "הר עמשא", "מעוז חיים", "חרב לאת", "יחיעם", "אפק", "דברת", "פרי גן",
+                "תל יצחק", "תדהר", "כפר אדומים", "צפרירים", "יודפת", "קלחים", "שמרת", "ארגמן",
+                "שדה אליעזר", "עין החורש", "מעונה", "גאולים", "הר גילה", "שדה נחמיה", "חניתה",
+                "רשפים", "שדה נחום", "כפר המכבי", "מענית", "אשרת", "בית עוזיאל", "אילון", "אבן ספיר",
+                "גבעת כ\"ח", "לוחמי הגיטאות", "גשר", "מטע", "כרמים", "נס הרים", "נתיב הל\"ה",
+                "בית עזרא", "נווה אטי\"ב", "ישרש", "נבטים", "נתיב הגדוד", "נווה זיו", "ניר אליהו",
+                "שער אפרים", "גן נר", "געש", "אושה", "אמנון", "רמת דוד", "חשמונאים", "יפעת",
+                "נתיב השיירה", "שומרה", "שערי תקווה", "אמונים", "מנות", "אילנייה", "כפר סאלד",
+                "בת הדר", "צופים", "מצפה נטופה", "אלומות", "יקום", "סופה", "אשחר", "כפר גליקסון",
+                "נווה ים", "יתד", "בני דרום", "טללים", "רוחמה", "רמת השופט", "שריד", "גליל ים",
+                "רמות נפתלי", "שאר ישוב", "מגל", "גבעת יערים", "מעיין ברוך", "שדה יצחק", "גת (קיבוץ)",
+                "יפתח", "גניגר", "געתון", "שדה משה", "מכמנים", "מולדת", "סנסנה", "בית אורן", "דן",
+                "פלך", "גמזו", "אחווה", "בית ניר", "ברקאי", "תאשור", "גבעת חיים (איחוד)", "עזר",
+                "לימן", "סער", "ריחן", "הגושרים", "עמוקה", "מורן", "גני יוחנן", "עין העמק", "עמינדב",
+                "כפר ברוך", "בוסתן הגליל", "ניר עם", "ארז", "קליה", "קציר", "נחשון", "אשכולות",
+                "עין הוד", "גבעת ניל\"י", "קריית ענבים", "גשר הזיו", "אביעזר", "יהל", "ניל\"י", "אוהד",
+                "עופר", "גברעם", "חצור-אשדוד", "חרוצים", "ינוב", "נס עמים", "ניצני עוז", "כמון",
+                "בית הלל", "בקעות", "רמת צבי", "שדמות דבורה", "מאור", "אחוזת ברק", "מבוא ביתר",
+                "ניר ח\"ן", "ברקן", "פצאל", "כפר אחים", "אודם", "עידן", "כנף", "גן שלמה",
+                "כפר ראש הנקרה", "מפלסים", "אליאב", "חבצלת השרון", "רועי", "מצפה", "גבים", "יסעור",
+                "חנתון", "בצת", "מצובה", "כרמייה", "נורית", "אבטליון", "זיקים", "תל עדשים", "דבורה",
+                "עתלית", "נוף איילון", "תובל", "בת שלמה", "הושעיה", "נצר סרני", "בית גוברין",
+                "שרונה", "צביה", "חלוץ", "כפר יהושע", "גבעת אבני", "שניר", "כפר חיטים", "עין שריד",
+                "אביאל", "שקף", "אייל", "בית נחמיה", "כפר חסידים א'", "גבעת ישעיהו", "בית גמליאל",
+                "יד מרדכי", "צור נתן", "חורשים", "דורות", "כרכום", "בית אלעזרי", "שעל", "בית שערים",
+                "נגבה", "כפר יחזקאל", "תלמי יחיאל", "הראל", "נחשולים", "עין עירון", "מעיין צבי",
+                "שובל", "סגולה", "המעפיל", "כפר ביאליק", "גבעון החדשה", "שדי אברהם", "פרוד",
+                "שורשים", "נחשונים", "יבול", "כורזים", "העוגן"
+            ],
+            8: [
+                "מבקיעים", "גבעת ברנר", "פארן", "בת חפר", "מסילת ציון", "נעמ\"ה", "קדמת צבי",
+                "אשל הנשיא", "כפר ורבורג", "צור הדסה", "תלמי יפה", "בורגתה", "אלמגור", "ניר משה",
+                "גבת", "רינתיה", "בן עמי", "גבעת השלושה", "רגבה", "הילה", "אור הנר", "רמות",
+                "רמות מנשה", "גינתון", "עינת", "ערוגות", "עולש", "כפר עזה", "מסד", "ניר ישראל",
+                "גן הדרום", "להב", "נווה מבטח", "ניצנים", "תקומה", "משמר הנגב", "רבדים", "ישע",
+                "כוכב מיכאל", "אורות", "כפר מנחם", "פלמחים", "בית נקופה", "צופר", "כחל", "מגידו",
+                "לבון", "טל שחר", "ניצני סיני", "צור יצחק", "רם-און", "החותרים", "חגלה", "תלמי יוסף",
+                "מי עמי", "גיזו", "יד חנה", "מגדים", "מרחביה (מושב)", "עין הבשור", "חגור", "כפר קיש",
+                "גיאה", "גבע כרמל", "מעלה גמלא", "עמיעוז", "דור", "עמיקם", "יד נתן", "דבירה",
+                "גן יאשיה", "בחן", "משמר השבעה", "שדי חמד", "רקפת", "צוקי ים", "ציפורי", "אומץ",
+                "עין כרמל", "רמת רזיאל", "כפר אוריה", "היוגב", "גבעות בר", "אביגדור", "עין איילה",
+                "באר טוביה", "שדה יואב", "בית זית", "בלפוריה", "כפר החורש", "כנרת (מושבה)",
+                "שריגים (לי-און)", "מנוף", "נתיב העשרה", "יעף", "תומר", "ניר צבי", "סלעית", "נורדייה",
+                "שואבה", "כפר מל\"ל", "גאליה", "שבי ציון", "מכמורת", "ברור חיל", "מתן", "משמר איילון",
+                "נווה ירק", "תלמי אלעזר", "יעד", "בית חנן", "מעלה החמישה", "עדנים", "ניר בנים",
+                "כפר ידידיה", "מעש", "קדרון", "בית לחם הגלילית", "כפר רות", "כפר חיים", "משמרות",
+                "מצפה אבי\"ב", "בית קמה", "בית חשמונאי", "עין תמר", "צור משה", "צורית", "בית יהושע",
+                "גנות הדר", "כפר טרומן", "להבות חביבה", "אביחיל", "שכניה", "גן השומרון", "כפר אביב",
+                "חולדה", "בארותיים", "רמות מאיר", "בית חנניה", "אלון הגליל", "הסוללים", "יובלים",
+                "כפר סירקין", "בניה", "לפיד", "כפר הרי\"ף", "שדה ניצן", "גני הדר", "ירקונה",
+                "כפר בן נון", "חניאל", "חופית", "בית הלוי", "אודים", "בני דרור", "הדר עם",
+                "יקנעם (מושבה)", "כפר הנגיד", "כפר שמואל", "שמשית", "גיבתון", "גילון", "משמרת",
+                "כפר מונש", "טל-אל", "כפר ויתקין", "כרם מהר\"ל", "מזור", "תימורים", "גן חיים",
+                "שילת", "עצמון שגב", "קורנית", "כפר האורנים", "בן שמן (מושב)", "נטף", "כפר מרדכי",
+                "סתרייה", "שורש", "חיבת ציון", "ביצרון", "כפר ביל\"ו", "כפר הס", "גת רימון", "עדי",
+                "רשפון", "נווה אילן", "גנות", "בית חירות", "מגשימים", "משגב דב", "גבעת ח\"ן",
+                "גן שורק", "נווה שלום", "בית יצחק-שער חפר", "בת חן", "שדמה", "רמות השבים", "הבונים",
+                "אירוס", "בני ציון", "אלוני אבא", "צופית", "מישר", "עין ורד", "כפר נטר", "משמר דוד",
+                "שדה ורבורג", "נטעים", "גני עם", "גבעת שפירא", "בית ינאי", "בית עובד"
+            ],
+            9: [
+                "כפר דניאל", "קיסריה", "בני עטרות", "לכיש", "מוצא עילית", "גבעת אלה", "נופית",
+                "בצרה", "חירות", "עשרת", "ביתן אהרן", "תמרת", "כרמי יוסף"
+            ],
+            10: [
+                "נירית", "ארסוף"
+            ]
+        };
+
+        const localitiesMap = new Map();
+        municipalLocalities.forEach(item => {
+            localitiesMap.set(item.name, {
+                name: item.name,
+                cluster: item.cluster,
+                council: item.council,
+                hasSubAreas: !!item.hasSubAreas
+            });
+        });
+
+        Object.entries(table7Clusters).forEach(([clusterStr, names]) => {
+            const cluster = parseInt(clusterStr, 10);
+            names.forEach(rawName => {
+                const cleanName = rawName.trim();
+                if (!localitiesMap.has(cleanName)) {
+                    localitiesMap.set(cleanName, {
+                        name: cleanName,
+                        cluster: cluster,
+                        council: "יישוב במועצה אזורית (לוח 7 למ\"ס 2021)",
+                        hasSubAreas: false
+                    });
+                }
+            });
+        });
+
+        const localitiesDB = Array.from(localitiesMap.values()).sort((a, b) => a.name.localeCompare(b.name, 'he'));
+
+        const localityInput = document.getElementById('locality-input');
+        const localityDropdown = document.getElementById('locality-dropdown');
+        const clearLocalityBtn = document.getElementById('clear-locality');
+
+        localityInput.addEventListener('input', (e) => {
+            const val = e.target.value.trim();
+            clearLocalityBtn.classList.toggle('hidden', val.length === 0);
+            if (val.length === 0) {
+                localityDropdown.classList.add('hidden');
+                return;
+            }
+            const q = val.toLowerCase();
+            const matches = localitiesDB.filter(l =>
+                l.name.toLowerCase().includes(q) || (l.council && l.council.toLowerCase().includes(q))
+            ).slice(0, 60);
+            renderLocalityDropdown(matches);
+        });
+
+        localityInput.addEventListener('focus', () => {
+            if (localityInput.value.trim().length > 0) {
+                localityInput.dispatchEvent(new Event('input'));
+            } else {
+                renderLocalityDropdown(localitiesDB.slice(0, 30));
+            }
+        });
+
+        document.addEventListener('click', (e) => {
+            const container = document.getElementById('locality-search-container');
+            if (container && !container.contains(e.target)) {
+                localityDropdown.classList.add('hidden');
+            }
+        });
+
+        function renderLocalityDropdown(items) {
+            if (items.length === 0) {
+                localityDropdown.innerHTML = `<div class="p-4 text-sm text-slate-500 text-center">לא נמצא יישוב או מועצה אזורית התואמים לחיפוש. נסו שם יישוב סמוך.</div>`;
+            } else {
+                localityDropdown.innerHTML = items.map(item => `
+                    <button type="button" onclick="selectLocality('${item.name.replace(/'/g, "\\'")}')"
+                            class="w-full text-right px-4 py-3 hover:bg-indigo-50 border-b border-slate-100 last:border-none flex items-center justify-between transition">
+                        <div>
+                            <span class="font-bold text-slate-800 block">${item.name}</span>
+                            <span class="text-xs text-slate-500">${item.council || ''}</span>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">אשכול ${item.cluster}</span>
+                            <span class="text-xs font-bold px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700">${clusterPointsMap[item.cluster]} נק'</span>
+                        </div>
+                    </button>
+                `).join('');
+            }
+            localityDropdown.classList.remove('hidden');
+        }
+
+        function selectLocality(name) {
+            const loc = localitiesDB.find(l => l.name === name);
+            if (!loc) return;
+
+            state.locality = loc;
+            state.baseCluster = loc.cluster;
+            state.effectiveCluster = loc.cluster;
+
+            localityInput.value = loc.name;
+            localityDropdown.classList.add('hidden');
+            clearLocalityBtn.classList.remove('hidden');
+            document.getElementById('locality-error').classList.add('hidden');
+
+            document.getElementById('selected-locality-card').classList.remove('hidden');
+            document.getElementById('selected-locality-name').textContent = loc.name;
+            document.getElementById('selected-locality-council').textContent = loc.council ? `${loc.council} • דירוג למ"ס 2021` : 'דירוג למ"ס 2021';
+            document.getElementById('selected-locality-type').textContent = loc.hasSubAreas
+                ? 'עיר גדולה (כוללת פילוח אזורים סטטיסטיים)'
+                : (loc.council && loc.council.startsWith('מ.א.') ? 'יישוב במועצה אזורית (טבלה 7 למ"ס)' : 'יישוב מוניציפלי שנבחר');
+            updateLocalityCardNumbers();
+
+            const subContainer = document.getElementById('sub-area-container');
+            const subSelect = document.getElementById('sub-area-select');
+            if (loc.hasSubAreas && subAreasDB[loc.name]) {
+                subSelect.innerHTML = subAreasDB[loc.name].map((sa, idx) =>
+                    `<option value="${idx}">${sa.label} (אשכול ${sa.cluster} - ${clusterPointsMap[sa.cluster]} נק')</option>`
+                ).join('');
+                subContainer.classList.remove('hidden');
+            } else {
+                subContainer.classList.add('hidden');
+            }
+
+            recalculateAll();
+        }
+
+        function handleSubAreaChange() {
+            if (!state.locality || !state.locality.hasSubAreas) return;
+            const idx = document.getElementById('sub-area-select').value;
+            const subObj = subAreasDB[state.locality.name][idx];
+            if (subObj) {
+                state.effectiveCluster = subObj.cluster;
+                updateLocalityCardNumbers();
+                recalculateAll();
+            }
+        }
+
+        function updateLocalityCardNumbers() {
+            document.getElementById('selected-locality-cluster').textContent = `אשכול ${state.effectiveCluster}`;
+            document.getElementById('selected-locality-points').textContent = `${clusterPointsMap[state.effectiveCluster]} נק'`;
+        }
+
+        function clearLocality() {
+            state.locality = null;
+            state.baseCluster = null;
+            state.effectiveCluster = null;
+            localityInput.value = '';
+            clearLocalityBtn.classList.add('hidden');
+            document.getElementById('selected-locality-card').classList.add('hidden');
+            document.getElementById('sub-area-container').classList.add('hidden');
+            recalculateAll();
+        }
+
+        // ==========================================
+        // 4. STEP NAVIGATION & HOUSEHOLD LOGIC
+        // ==========================================
+        function goToStep(stepNum) {
+            state.currentStep = stepNum;
+            document.querySelectorAll('.step-section').forEach(el => el.classList.add('hidden'));
+            const target = document.getElementById(`step-${stepNum}`);
+            if (target) target.classList.remove('hidden');
+
+            document.querySelectorAll('.step-nav-btn').forEach((btn, idx) => {
+                const s = idx + 1;
+                const badge = btn.querySelector('span:first-child');
+                if (s === stepNum) {
+                    btn.className = "step-nav-btn p-3 rounded-2xl border-2 border-indigo-600 bg-indigo-50 text-indigo-900 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition";
+                    badge.className = "w-6 h-6 rounded-full bg-indigo-600 text-white text-xs flex items-center justify-center font-extrabold";
+                } else {
+                    btn.className = "step-nav-btn p-3 rounded-2xl border border-slate-200 bg-white text-slate-600 hover:border-indigo-300 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition";
+                    badge.className = "w-6 h-6 rounded-full bg-slate-200 text-slate-700 text-xs flex items-center justify-center font-extrabold";
+                }
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function getIncomeScenario() {
+            const status = document.getElementById('family-status').value;
+            const age = parseInt(document.getElementById('student-age').value, 10) || 24;
+            const estranged = document.getElementById('is-estranged').checked;
+
+            if (status === 'married' || status === 'parent') {
+                return age < 30 && !estranged ? 'married_or_parent_under_30' : 'married_or_parent_over_30';
+            }
+            if (status === 'single' && age < 30 && !estranged) {
+                return 'under_30_parents';
+            }
+            return 'adult_no_kids';
+        }
+
+        function handleAutoBtlChange() {
+            const isAutoBtl = document.getElementById('is-auto-btl').checked;
+            const regularFields = document.getElementById('income-regular-fields');
+            if (isAutoBtl) {
+                regularFields.classList.add('opacity-60');
+            } else {
+                regularFields.classList.remove('opacity-60');
+            }
+            recalculateAll();
+        }
+
+        function handleFamilyUI() {
+            const scenario = getIncomeScenario();
+            const status = document.getElementById('family-status').value;
+            const age = parseInt(document.getElementById('student-age').value, 10) || 24;
+
+            // סנכרון אוטומטי של קבוצת הגיל בשלב 4 (נסיבות ייחודיות)
+            const ucAgeSelect = document.getElementById('uc-age-group');
+            if (ucAgeSelect) {
+                ucAgeSelect.value = age < 30 ? 'under30' : 'over30';
+                updateUniqueCircumstancesUI(false);
+            }
+
+            const estrangedWrapper = document.getElementById('estranged-wrapper');
+            if (age < 30) {
+                estrangedWrapper.classList.remove('opacity-50', 'pointer-events-none');
+            } else {
+                document.getElementById('is-estranged').checked = false;
+                estrangedWrapper.classList.add('opacity-50', 'pointer-events-none');
+            }
+
+            const parentsFields = document.getElementById('parents-fields');
+            const parentsCountWrapper = document.getElementById('parents-count-wrapper');
+            const siblingsWrapper = document.getElementById('siblings-wrapper');
+            const ownFamilyFields = document.getElementById('own-family-fields');
+            const studentIncomeWrapper = document.getElementById('student-income-wrapper');
+            const spouseWrapper = document.getElementById('spouse-wrapper');
+            const spouseIncomeWrapper = document.getElementById('spouse-income-wrapper');
+            const childrenWrapper = document.getElementById('children-wrapper');
+            const hint = document.getElementById('household-hint');
+
+            if (scenario === 'under_30_parents') {
+                // רווק/ה (ללא ילדים) עד גיל 30: מתייחסים אך ורק להכנסות ההורים!
+                parentsFields.classList.remove('hidden');
+                parentsCountWrapper.classList.remove('hidden');
+                siblingsWrapper.classList.remove('hidden');
+                ownFamilyFields.classList.add('hidden');
+                hint.innerHTML = `<strong>רווק/ה (ללא ילדים) מתחת לגיל 30:</strong> מתייחסים <strong>אך ורק להכנסות ההורים</strong> (ולא להכנסת הסטודנט/ית)! ההכנסה מתחלקת במספר הנפשות בבית ההורים (ההורים + הסטודנט/ית + אחים/אחיות בבית עד גיל 24).`;
+            } else if (scenario === 'adult_no_kids') {
+                // רווק/ה ללא ילדים מעל גיל 30 (או נתק מוחלט): רק הכנסת הסטודנט/ית
+                parentsFields.classList.add('hidden');
+                ownFamilyFields.classList.remove('hidden');
+                studentIncomeWrapper.classList.remove('hidden');
+                spouseWrapper.classList.add('hidden');
+                spouseIncomeWrapper.classList.add('hidden');
+                childrenWrapper.classList.add('hidden');
+                document.getElementById('has-spouse').value = '0';
+                hint.innerHTML = "<strong>רווק/ה ללא ילדים (גיל 30+ / נתק מוחלט):</strong> מתייחסים <strong>אך ורק להכנסות הסטודנט/ית</strong> חלקי נפשות התא של הסטודנט/ית.";
+            } else if (scenario === 'married_or_parent_under_30') {
+                // נשוי/אה או הורה לילדים מתחת לגיל 30: פיצול ניקוד! 75% ניקוד מהכנסת הסטודנט ובן/בת הזוג + 25% ניקוד מהכנסת ההורים, כששניהם מתחלקים בכמות הנפשות של הסטודנט, בן/בת הזוג וילדיהם!
+                parentsFields.classList.remove('hidden');
+                parentsCountWrapper.classList.add('hidden');
+                siblingsWrapper.classList.add('hidden');
+                document.getElementById('siblings-count').value = '0';
+                ownFamilyFields.classList.remove('hidden');
+                studentIncomeWrapper.classList.remove('hidden');
+                spouseWrapper.classList.remove('hidden');
+                spouseIncomeWrapper.classList.remove('hidden');
+                if (status === 'married') {
+                    document.getElementById('has-spouse').value = '1';
+                    childrenWrapper.classList.add('hidden');
+                    document.getElementById('children-count').value = '0';
+                    hint.innerHTML = "<strong>נשוי/אה (ללא ילדים) מתחת לגיל 30 (חישוב מפוצל 75% / 25%):</strong> המחשבון מחשב <strong>בנפרד</strong> ניקוד להכנסת הסטודנט/ית ובן/בת הזוג (75% משקל) וניקוד להכנסת ההורים (25% משקל) — כששני החלקים מתחלקים <strong>בכמות הנפשות של הסטודנט/ית ובן/בת הזוג</strong> (ללא אחים/אחיות בבית ההורים)!";
+                } else {
+                    childrenWrapper.classList.remove('hidden');
+                    hint.innerHTML = "<strong>הורה לילד/ים מתחת לגיל 30 (חישוב מפוצל 75% / 25%):</strong> המחשבון מחשב <strong>בנפרד</strong> ניקוד להכנסת הסטודנט/ית ובן/בת הזוג (75% משקל) וניקוד להכנסת ההורים (25% משקל) — כששני החלקים מתחלקים <strong>בכמות הנפשות של הסטודנט/ית, בן/בת הזוג וילדיהם</strong> (ללא אחים/אחיות בבית ההורים)!";
+                }
+            } else if (scenario === 'married_or_parent_over_30') {
+                // נשוי/אה או הורה לילדים מעל גיל 30: אך ורק הכנסות הסטודנט ובן/בת הזוג
+                parentsFields.classList.add('hidden');
+                ownFamilyFields.classList.remove('hidden');
+                studentIncomeWrapper.classList.remove('hidden');
+                spouseWrapper.classList.remove('hidden');
+                spouseIncomeWrapper.classList.remove('hidden');
+                if (status === 'married') {
+                    document.getElementById('has-spouse').value = '1';
+                    childrenWrapper.classList.add('hidden');
+                    document.getElementById('children-count').value = '0';
+                    hint.innerHTML = "<strong>נשוי/אה (ללא ילדים) מגיל 30 ומעלה:</strong> מתייחסים <strong>אך ורק להכנסות הסטודנט/ית ובן/בת הזוג</strong>, חלקי מספר הנפשות בתא המשפחתי (סטודנט/ית + בן/בת זוג).";
+                } else {
+                    childrenWrapper.classList.remove('hidden');
+                    hint.innerHTML = "<strong>הורה לילד/ים מגיל 30 ומעלה:</strong> מתייחסים <strong>אך ורק להכנסות הסטודנט/ית ובן/בת הזוג</strong>, חלקי מספר הנפשות בתא המשפחתי (סטודנט/ית + בן/בת זוג + ילדים).";
+                }
+            }
+
+            recalculateAll();
+        }
+
+        function handleUcAgeGroupChange() {
+            const group = document.getElementById('uc-age-group').value;
+            const ageInput = document.getElementById('student-age');
+            const currentAge = parseInt(ageInput.value, 10) || 24;
+            if (group === 'under30' && currentAge >= 30) {
+                ageInput.value = '24';
+                handleFamilyUI();
+                return;
+            }
+            if (group === 'over30' && currentAge < 30) {
+                ageInput.value = '30';
+                handleFamilyUI();
+                return;
+            }
+            updateUniqueCircumstancesUI(true);
+        }
+
+        function updateUniqueCircumstancesUI(shouldRecalc) {
+            const group = document.getElementById('uc-age-group').value;
+            const u30Box = document.getElementById('uc-under30-box');
+            const o30Box = document.getElementById('uc-over30-box');
+            const famLabel = document.getElementById('uc-family-dis-label');
+            const famHint = document.getElementById('uc-family-dis-hint');
+
+            if (group === 'under30') {
+                u30Box.classList.remove('hidden');
+                o30Box.classList.add('hidden');
+                famLabel.textContent = 'נכות של אחד מבני המשפחה (הורה, אח/ות, בן/בת זוג או ילד/ה):';
+                famHint.textContent = 'מתחת לגיל 30: בחרו את אחוזי הנכות המוכרים של אחד מבני המשפחה כדי לראות את הניקוד.';
+            } else {
+                u30Box.classList.add('hidden');
+                o30Box.classList.remove('hidden');
+                famLabel.textContent = 'נכות של אחד מילדי הסטודנט/ית או של בן/בת הזוג בלבד (ללא משפחה מורחבת):';
+                famHint.textContent = 'מעל גיל 30: נלקחת בחשבון אך ורק נכות של ילד/ה של הסטודנט/ית או של בן/בת הזוג.';
+            }
+
+            if (shouldRecalc) {
+                recalculateAll();
+            }
+        }
+
+        function getStandardPersons(count) {
+            const table = { 1: 1.25, 2: 2.00, 3: 2.65, 4: 3.20, 5: 3.75, 6: 4.25, 7: 4.75, 8: 5.20, 9: 5.60 };
+            if (count <= 0) return 1.25;
+            if (count <= 9) return table[count];
+            return +(5.60 + (count - 9) * 0.40).toFixed(2);
+        }
+
+        function getIncomePoints(perCapita) {
+            if (perCapita <= 3100) return 40;
+            if (perCapita <= 3550) return 35;
+            if (perCapita <= 4000) return 30;
+            if (perCapita <= 4450) return 25;
+            if (perCapita <= 4900) return 20;
+            if (perCapita <= 5350) return 15;
+            if (perCapita <= 5750) return 10;
+            return 0;
+        }
+
+        // ==========================================
+        // 5. MAIN RECALCULATION & DOCUMENT CHECKLIST
+        // ==========================================
+        let latestSummary = "";
+
+        function recalculateAll() {
+            const isAutoBtl = document.getElementById('is-auto-btl').checked;
+            const scenario = getIncomeScenario();
+            const parentsIncomeRaw = document.getElementById('parents-income').value.trim();
+            const studentIncomeRaw = document.getElementById('student-income').value.trim();
+            const spouseIncomeRaw = document.getElementById('spouse-income').value.trim();
+
+            const studentIncome = Math.max(0, parseFloat(studentIncomeRaw) || 0);
+            const parentsCount = parseInt(document.getElementById('parents-count').value, 10) || 0;
+            const siblingsCount = Math.max(0, parseInt(document.getElementById('siblings-count').value, 10) || 0);
+            const parentsIncome = Math.max(0, parseFloat(parentsIncomeRaw) || 0);
+            const hasSpouse = parseInt(document.getElementById('has-spouse').value, 10) || 0;
+            const spouseIncome = hasSpouse ? Math.max(0, parseFloat(spouseIncomeRaw) || 0) : 0;
+            const childrenCount = Math.max(0, parseInt(document.getElementById('children-count').value, 10) || 0);
+
+            let incomePts = 0;
+            let breakdownHTML = "";
+
+            if (scenario === 'under_30_parents') {
+                // אך ורק הכנסות ההורים חלקי נפשות הבית (1 סטודנט + הורים + אחים עד גיל 24)
+                const totalMembers = 1 + parentsCount + siblingsCount;
+                const stdPersons = getStandardPersons(totalMembers);
+                const hasIncomeInput = parentsIncomeRaw !== '';
+                const perCapita = Math.round(parentsIncome / stdPersons);
+                incomePts = hasIncomeInput ? getIncomePoints(perCapita) : 0;
+
+                breakdownHTML = `
+                    <div class="flex justify-between"><span>נפשות מוכרות בבית ההורים (סטודנט + ${parentsCount} הורים + ${siblingsCount} אחים עד גיל 24):</span><strong>${totalMembers} נפשות (${stdPersons.toFixed(2)} סטנדרטיות)</strong></div>
+                    <div class="flex justify-between"><span>הכנסת ההורים המחושבת (ללא הכנסת הסטודנט ובן/בת הזוג):</span><strong>${hasIncomeInput ? parentsIncome.toLocaleString('he-IL') + ' ₪' : 'טרם הוזנה הכנסה'}</strong></div>
+                    <div class="flex justify-between"><span>הכנסה לנפש סטנדרטית:</span><strong class="text-indigo-700">${hasIncomeInput ? perCapita.toLocaleString('he-IL') + ' ₪' : '— (הזינו הכנסה לחישוב)'}</strong></div>
+                `;
+            } else if (scenario === 'adult_no_kids') {
+                // רווק/ה או נשוי/אה ללא ילדים מעל גיל 30 (או נתק מוחלט): רק הכנסות הסטודנט ובן/בת הזוג
+                const totalMembers = 1 + hasSpouse;
+                const stdPersons = getStandardPersons(totalMembers);
+                const hasIncomeInput = studentIncomeRaw !== '' || (hasSpouse && spouseIncomeRaw !== '');
+                const combinedIncome = studentIncome + spouseIncome;
+                const perCapita = Math.round(combinedIncome / stdPersons);
+                incomePts = hasIncomeInput ? getIncomePoints(perCapita) : 0;
+
+                breakdownHTML = `
+                    <div class="flex justify-between"><span>נפשות בתא המשפחתי (סטודנט${hasSpouse ? ' + בן/בת זוג' : ''}):</span><strong>${totalMembers} נפשות (${stdPersons.toFixed(2)} סטנדרטיות)</strong></div>
+                    <div class="flex justify-between"><span>הכנסה משותפת (סטודנט${hasSpouse ? ' + בן/בת זוג' : ''}):</span><strong>${hasIncomeInput ? combinedIncome.toLocaleString('he-IL') + ' ₪' : 'טרם הוזנה הכנסה'}</strong></div>
+                    <div class="flex justify-between"><span>הכנסה לנפש סטנדרטית:</span><strong class="text-indigo-700">${hasIncomeInput ? perCapita.toLocaleString('he-IL') + ' ₪' : '— (הזינו הכנסה לחישוב)'}</strong></div>
+                `;
+            } else if (scenario === 'married_or_parent_under_30') {
+                // נשוי/אה או הורה לילדים עד גיל 30: פיצול ניקוד ל-2!
+                // חלק א': 75% משקל להכנסת הסטודנט ובן/בת הזוג חלקי נפשות הסטודנט + בן/בת זוג + ילדים
+                // חלק ב': 25% משקל להכנסת ההורים חלקי נפשות הסטודנט + בן/בת זוג + ילדים
+                const ownMembers = 1 + hasSpouse + childrenCount;
+                const stdOwnPersons = getStandardPersons(ownMembers);
+
+                const hasOwnIncomeInput = studentIncomeRaw !== '' || (hasSpouse && spouseIncomeRaw !== '');
+                const hasParentsIncomeInput = parentsIncomeRaw !== '';
+
+                const ownCombinedIncome = studentIncome + spouseIncome;
+                const ownPerCapita = Math.round(ownCombinedIncome / stdOwnPersons);
+                const ownRawPts = hasOwnIncomeInput ? getIncomePoints(ownPerCapita) : 0;
+                const ownWeightedPts = ownRawPts * 0.75;
+
+                const parentsPerCapita = Math.round(parentsIncome / stdOwnPersons);
+                const parentsRawPts = hasParentsIncomeInput ? getIncomePoints(parentsPerCapita) : 0;
+                const parentsWeightedPts = parentsRawPts * 0.25;
+
+                incomePts = Math.round((ownWeightedPts + parentsWeightedPts) * 10) / 10;
+
+                breakdownHTML = `
+                    <div class="flex justify-between"><span>נפשות בתא של הסטודנט/ית (סטודנט${hasSpouse ? ' + בן/בת זוג' : ''} + ${childrenCount} ילדים):</span><strong>${ownMembers} נפשות (${stdOwnPersons.toFixed(2)} סטנדרטיות)</strong></div>
+                    <div class="flex justify-between text-emerald-900"><span>חלק א׳ — הכנסת סטודנט ובן/בת זוג חלקי נפשות תא הסטודנט (${hasOwnIncomeInput ? ownPerCapita.toLocaleString('he-IL') + ' ₪ לנפש → ' + ownRawPts + ' נק׳ × 75%' : 'טרם הוזנה הכנסה'}):</span><strong>${ownWeightedPts.toFixed(2)} נק׳</strong></div>
+                    <div class="flex justify-between text-indigo-900"><span>חלק ב׳ — הכנסת ההורים חלקי נפשות תא הסטודנט (${hasParentsIncomeInput ? parentsPerCapita.toLocaleString('he-IL') + ' ₪ לנפש → ' + parentsRawPts + ' נק׳ × 25%' : 'טרם הוזנה הכנסה'}):</span><strong>${parentsWeightedPts.toFixed(2)} נק׳</strong></div>
+                `;
+            } else if (scenario === 'married_or_parent_over_30') {
+                // נשוי/אה או הורה לילדים מעל גיל 30: אך ורק הכנסות הסטודנט ובן/בת הזוג חלקי נפשות התא של הסטודנט
+                const ownMembers = 1 + hasSpouse + childrenCount;
+                const stdOwnPersons = getStandardPersons(ownMembers);
+                const hasOwnIncomeInput = studentIncomeRaw !== '' || (hasSpouse && spouseIncomeRaw !== '');
+                const ownCombinedIncome = studentIncome + spouseIncome;
+                const perCapita = Math.round(ownCombinedIncome / stdOwnPersons);
+                incomePts = hasOwnIncomeInput ? getIncomePoints(perCapita) : 0;
+
+                breakdownHTML = `
+                    <div class="flex justify-between"><span>נפשות בתא המשפחתי (סטודנט${hasSpouse ? ' + בן/בת זוג' : ''} + ${childrenCount} ילדים):</span><strong>${totalMembersLabel(ownMembers, stdOwnPersons)}</strong></div>
+                    <div class="flex justify-between"><span>הכנסה משותפת (סטודנט${hasSpouse ? ' + בן/בת זוג' : ''}):</span><strong>${hasOwnIncomeInput ? ownCombinedIncome.toLocaleString('he-IL') + ' ₪' : 'טרם הוזנה הכנסה'}</strong></div>
+                    <div class="flex justify-between"><span>הכנסה לנפש סטנדרטית:</span><strong class="text-indigo-700">${hasOwnIncomeInput ? perCapita.toLocaleString('he-IL') + ' ₪' : '— (הזינו הכנסה לחישוב)'}</strong></div>
+                `;
+            }
+
+            document.getElementById('income-breakdown-details').innerHTML = breakdownHTML;
+            document.getElementById('income-pts-val').textContent = `${incomePts} / 40 נק׳`;
+
+            // 2. Cluster points (up to 18)
+            const clusterPts = state.effectiveCluster ? (clusterPointsMap[state.effectiveCluster] || 0) : 0;
+
+            // 3. Mandatory service points (up to 10)
+            const serviceMonths = parseInt(document.getElementById('service-months').value, 10) || 0;
+            const servicePts = serviceMonths >= 21 ? 10 : serviceMonths >= 11 ? 7 : 0;
+
+            // 4. Reserve duty points: 1-7 days = 5 pts, 8+ days = 10 pts
+            const reservePts = parseInt(document.getElementById('reserve-days').value, 10) || 0;
+
+            // 5. National priority (2 pts) + Unique circumstances (up to 20 pts)
+            const priorityPts = document.getElementById('national-priority').value === 'yes' ? 2 : 0;
+
+            const ucAgeGroup = document.getElementById('uc-age-group').value;
+            const familyDisPts = parseInt(document.getElementById('uc-family-dis').value, 10) || 0;
+
+            let condCount = 0;
+            let ucStudentDis = false;
+            let ucSingleParent = false;
+            let ucLoneImmigrant = false;
+            let ucOneOrphan = false;
+            let ucOrphanBoth = false;
+
+            if (ucAgeGroup === 'under30') {
+                ucStudentDis = document.getElementById('uc-u30-dis').checked;
+                ucSingleParent = document.getElementById('uc-u30-single-parent').checked;
+                ucOneOrphan = document.getElementById('uc-u30-one-orphan').checked;
+                ucLoneImmigrant = document.getElementById('uc-u30-lone-immigrant').checked;
+                ucOrphanBoth = document.getElementById('uc-orphan').checked;
+                condCount = [ucStudentDis, ucSingleParent, ucOneOrphan, ucLoneImmigrant].filter(Boolean).length;
+            } else {
+                ucStudentDis = document.getElementById('uc-o30-dis').checked;
+                ucSingleParent = document.getElementById('uc-o30-single-parent').checked;
+                condCount = [ucStudentDis, ucSingleParent].filter(Boolean).length;
+            }
+
+            const personalPts = condCount >= 2 ? 14 : condCount === 1 ? 9 : 0;
+            let uniquePts = Math.min(20, personalPts + familyDisPts);
+            if (ucOrphanBoth) uniquePts = 20;
+
+            document.getElementById('unique-pts-badge').textContent = `${uniquePts} / 20 נק׳`;
+
+            const extraPts = priorityPts + uniquePts;
+
+            if (isAutoBtl) {
+                incomePts = 40;
+                document.getElementById('income-breakdown-details').innerHTML = `
+                    <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950 font-bold">
+                        ✓ מצב ייחודי (סעיף 1.10): זכאות למלוא ניקוד סעיף ההכנסות (40 / 40 נק׳) בגין קבלת קצבה מיוחדת מביטוח לאומי (הבטחת הכנסה / מזונות מביטוח לאומי / אזרח ותיק או שארים עם תוספת השלמת הכנסה).
+                    </div>
+                `;
+                document.getElementById('income-pts-val').textContent = `40 / 40 נק׳ (מצב ייחודי)`;
+            }
+
+            const totalScore = Math.round((incomePts + clusterPts + servicePts + reservePts + extraPts) * 10) / 10;
+
+            // Update sidebar summary
+            document.getElementById('sidebar-total-score').textContent = totalScore;
+            document.getElementById('sidebar-pts-income').textContent = isAutoBtl ? '40 / 40 נק׳ (ייחודי)' : `${incomePts} / 40 נק׳`;
+            document.getElementById('sidebar-pts-cluster').textContent = `${clusterPts} / 18 נק׳`;
+            document.getElementById('sidebar-pts-service').textContent = `${servicePts} / 10 נק׳`;
+            document.getElementById('sidebar-pts-reserve').textContent = `${reservePts} / 10 נק׳`;
+            document.getElementById('sidebar-pts-extra').textContent = `${extraPts} / 22 נק׳`;
+
+            const statusBadge = document.getElementById('sidebar-status-badge');
+            if (state.isEligible) {
+                statusBadge.textContent = 'עומד/ת בתנאי הסף';
+                statusBadge.className = 'px-2.5 py-1 rounded-full text-xs font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30';
+            } else {
+                statusBadge.textContent = 'אי-עמידה בתנאי סף';
+                statusBadge.className = 'px-2.5 py-1 rounded-full text-xs font-extrabold bg-red-500/20 text-red-300 border border-red-400/30';
+            }
+
+            // Build personalized document checklist
+            const requiresParentsDocs = (scenario === 'under_30_parents' || scenario === 'married_or_parent_under_30');
+            const requiresSpouseDocs = (scenario !== 'under_30_parents' && hasSpouse === 1);
+
+            let btTitle = 'אישורי ביטוח לאומי (תקופות ביטוח ומעסיקים + אישור תשלומים שנתי) ';
+            if (scenario === 'under_30_parents') {
+                btTitle += 'עבור ההורים ועבורך';
+            } else if (scenario === 'married_or_parent_under_30') {
+                btTitle += `עבורך${requiresSpouseDocs ? ', עבור בן/ת הזוג' : ''} ועבור ההורים (לפי חישוב 75%/25%)`;
+            } else {
+                btTitle += `עבורך${requiresSpouseDocs ? ' ועבור בן/ת הזוג' : ''}`;
+            }
+
+            const docs = [
+                {
+                    sec: 'סעיף 2.1',
+                    title: 'תעודת זהות + ספח פתוח ומעודכן',
+                    desc: 'צילום ברור של ת"ז וספח פתוח במלואו לאימות כתובת המגורים, גיל הילדים/אחים והמצב המשפחתי.'
+                },
+                {
+                    sec: 'סעיף 2.2',
+                    title: 'אישור לימודים ואישור גובה שכ"ל לתשפ"ז',
+                    desc: 'אישור רשמי מהמוסד המוכר הכולל פירוט רכיבי שכר לימוד אקדמיים (מינימום 60%).'
+                },
+                {
+                    sec: 'סעיף 2.4',
+                    title: 'אישור ניהול חשבון בנק או צילום המחאה מבוטלת',
+                    desc: 'על שם הסטודנט/ית בלבד, תואם לפרטי טופס הבקשה.'
+                },
+                {
+                    sec: 'סעיפים 2.11 + 2.12',
+                    title: btTitle,
+                    desc: 'שני טפסים מביטוח לאומי לכל גורם חייב בדיווח (ללא הכללת קצבת ילדים, ילד נכה, ניידות או סיעוד).'
+                }
+            ];
+
+            if (isAutoBtl) {
+                docs.push({
+                    sec: 'סעיף 2.14',
+                    title: 'טופס "אישור זכאות שנתי" מביטוח לאומי (קצבה מיוחדת)',
+                    desc: 'אישור רשמי המעיד על קבלת הבטחת הכנסה / מזונות מביטוח לאומי / גמלת אזרח ותיק או שארים עם תוספת השלמת הכנסה.'
+                });
+            }
+
+            if (requiresParentsDocs && parentsCount > 0) {
+                docs.push({
+                    sec: 'סעיף 2.1ב',
+                    title: 'צילום ת"ז וספח פתוח של ההורים',
+                    desc: scenario === 'under_30_parents'
+                        ? 'להוכחת הרכב התא המשפחתי ומספר האחים עד גיל 24.'
+                        : 'להוכחת הקשר המשפחתי ופרטי ההורים לצורך חישוב רכיב ההכנסה (25%).'
+                });
+            }
+
+            if (serviceMonths > 0) {
+                docs.push({
+                    sec: 'סעיף 2.5',
+                    title: 'תעודת שחרור משירות חובה / אישור שירות לאומי-אזרחי',
+                    desc: 'אישור רשמי הכולל תאריך גיוס ותאריך שחרור (ללא שירות קבע).'
+                });
+            }
+
+            if (reservePts > 0) {
+                docs.push({
+                    sec: 'סעיף 2.6',
+                    title: 'טופס 3010 (אישור שחרור ממילואים) או אישור שמ"פ פעיל',
+                    desc: 'אישור רשמי על ימי מילואים פעילים בתקופה הקובעת (15.12.2025–16.12.2026).'
+                });
+            }
+
+            if (document.getElementById('is-estranged').checked) {
+                docs.push({
+                    sec: 'סעיף 2.10',
+                    title: 'תצהיר נתק מוחלט ייעודי של מיל-go חתום ע"י עו"ד',
+                    desc: 'תצהיר רשמי חתום לא לפני דצמבר 2026 על טופס המלגה.'
+                });
+            }
+
+            if (ucStudentDis || familyDisPts > 0) {
+                docs.push({
+                    sec: 'סעיף 2.15',
+                    title: 'אישור אחוזי נכות רפואית/כללית (20% ומעלה)',
+                    desc: 'אישור רשמי מביטוח לאומי או משרד הביטחון.'
+                });
+            }
+
+            if (ucSingleParent) {
+                docs.push({
+                    sec: 'סעיף 2.7',
+                    title: 'תצהיר הורה יחיד חתום ע"י עורך דין (לילדים עד גיל 18)',
+                    desc: 'תצהיר עדכני לפי חוק סיוע למשפחות שבראשן הורה עצמאי.'
+                });
+            }
+
+            if (ucOneOrphan) {
+                docs.push({
+                    sec: 'סעיף 2.8',
+                    title: 'תעודת פטירה ממשרד הפנים (פטירת הורה אחד)',
+                    desc: 'מסמך רשמי המעיד על פטירת ההורה.'
+                });
+            }
+
+            if (ucOrphanBoth) {
+                docs.push({
+                    sec: 'סעיף 2.8',
+                    title: 'תעודות פטירה ממשרד הפנים (פטירת שני ההורים)',
+                    desc: 'מסמך רשמי המעיד על פטירת שני ההורים.'
+                });
+            }
+
+            if (ucLoneImmigrant) {
+                docs.push({
+                    sec: 'סעיף 2.9',
+                    title: 'אישור עולה בודד ממשרד העלייה והקליטה + תצהיר נתק מוחלט',
+                    desc: 'אישור עלייה בצירוף תצהיר עו"ד על נתק מוחלט משני ההורים.'
+                });
+            }
+
+            document.getElementById('docs-counter').textContent = `${docs.length} מסמכים נדרשים`;
+            document.getElementById('docs-list').innerHTML = docs.map(d => `
+                <label class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-indigo-300 transition cursor-pointer">
+                    <input type="checkbox" class="mt-1 w-4 h-4 rounded text-emerald-600 focus:ring-emerald-500" />
+                    <div class="space-y-1">
+                        <div class="flex items-center gap-2">
+                            <span class="px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-800 text-[11px] font-extrabold">${d.sec}</span>
+                            <span class="font-bold text-slate-900 text-sm">${d.title}</span>
+                        </div>
+                        <p class="text-xs text-slate-600">${d.desc}</p>
+                    </div>
+                </label>
+            `).join('');
+
+            latestSummary = [
+                `סיכום בדיקת זכאות למלגת מיל-go תשפ"ז (אפיקדמיה):`,
+                `• סטטוס תנאי סף: ${state.isEligible ? 'עומד/ת בתנאי הסף' : 'קיימת אי-עמידה בתנאי סף'}`,
+                `• ציון משוקלל משוער: ${totalScore} / 100 נקודות`,
+                `• פירוט: הכנסה (${incomePts}/40) | אשכול למ"ס (${clusterPts}/18) | שירות חובה (${servicePts}/10) | מילואים (${reservePts}/10) | עדיפות ונסיבות (${extraPts}/22)`,
+                `• יישוב שנבחר: ${state.locality ? state.locality.name + ' (אשכול ' + state.effectiveCluster + ')' : 'לא נבחר'}`,
+                ``,
+                `רשימת מסמכים להגשה:`,
+                ...docs.map((d, i) => `${i + 1}. ${d.title} (${d.sec})`)
+            ].join('\n');
+        }
+
+        function totalMembersLabel(members, std) {
+            return `${members} נפשות (${std.toFixed(2)} סטנדרטיות)`;
+        }
+
+        // ==========================================
+        // 6. ACCESSIBILITY & CLIPBOARD HELPERS
+        // ==========================================
+        let fontScale = 100;
+        function adjustFontSize(delta) {
+            fontScale = Math.min(130, Math.max(85, fontScale + delta * 5));
+            document.documentElement.style.fontSize = fontScale + '%';
+        }
+        function toggleContrast() { document.body.classList.toggle('a11y-contrast'); }
+        function toggleLinks() { document.body.classList.toggle('a11y-links'); }
+        function resetA11y() {
+            fontScale = 100;
+            document.documentElement.style.fontSize = '100%';
+            document.body.classList.remove('a11y-contrast', 'a11y-links');
+        }
+        function resetAllCalculator() {
+            // איפוס הגדרות נגישות
+            resetA11y();
+
+            // איפוס שלב 1: תנאי סף
+            document.getElementById('study-track').value = 'ba';
+            document.getElementById('handasai-subtrack').value = 'handasai_day';
+            document.querySelector('input[name="tuition_ok"][value="yes"]').checked = true;
+            document.querySelector('input[name="citizen_ok"][value="yes"]').checked = true;
+            document.querySelector('input[name="no_prior_degree"][value="yes"]').checked = true;
+
+            // איפוס שלב 2: יישוב ואשכול
+            clearLocality();
+
+            // איפוס שלב 3: הכנסות ומשפחה
+            document.getElementById('is-auto-btl').checked = false;
+            document.getElementById('income-regular-fields').classList.remove('opacity-60');
+            document.getElementById('family-status').value = 'single';
+            document.getElementById('student-age').value = '24';
+            document.getElementById('is-estranged').checked = false;
+            document.getElementById('parents-count').value = '2';
+            document.getElementById('siblings-count').value = '0';
+            document.getElementById('parents-income').value = '';
+            document.getElementById('student-income').value = '';
+            document.getElementById('has-spouse').value = '1';
+            document.getElementById('spouse-income').value = '';
+            document.getElementById('children-count').value = '0';
+
+            // איפוס שלב 4: שירות ונסיבות ייחודיות
+            document.getElementById('service-months').value = '0';
+            document.getElementById('reserve-days').value = '0';
+            document.getElementById('national-priority').value = 'no';
+            document.getElementById('uc-age-group').value = 'under30';
+            document.getElementById('uc-u30-dis').checked = false;
+            document.getElementById('uc-u30-single-parent').checked = false;
+            document.getElementById('uc-u30-one-orphan').checked = false;
+            document.getElementById('uc-u30-lone-immigrant').checked = false;
+            document.getElementById('uc-o30-dis').checked = false;
+            document.getElementById('uc-o30-single-parent').checked = false;
+            document.getElementById('uc-orphan').checked = false;
+            document.getElementById('uc-family-dis').value = '0';
+
+            // חזרה לשלב 1 והפעלת חישוב מחדש ל-0 נקודות
+            handleTrackChange();
+            handleFamilyUI();
+            goToStep(1);
+
+            const toast = document.getElementById('toast-box');
+            toast.textContent = 'כל הנתונים והבחירות במחשבון אופסו ל-0!';
+            toast.style.display = 'block';
+            setTimeout(() => { toast.style.display = 'none'; }, 3000);
+        }
+        function openA11yModal() { document.getElementById('a11y-modal').style.display = 'flex'; }
+        function closeA11yModal() { document.getElementById('a11y-modal').style.display = 'none'; }
+
+        function copySummary() {
+            const ta = document.createElement('textarea');
+            ta.value = latestSummary;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try {
+                document.execCommand('copy');
+                const toast = document.getElementById('toast-box');
+                toast.textContent = 'הסיכום ורשימת המסמכים הועתקו ללוח!';
+                toast.style.display = 'block';
+                setTimeout(() => { toast.style.display = 'none'; }, 3000);
+            } catch (e) {}
+            document.body.removeChild(ta);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            closeA11yModal();
+            handleTrackChange();
+            handleFamilyUI();
+        });
+    </script>
+</body>
+</html>
